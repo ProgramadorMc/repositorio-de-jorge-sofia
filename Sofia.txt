@@ -1,2 +1,3 @@
 ola como estas
 Patron aprendido: Analicé el chat y detecté el patrón recurrente en la palabra 'ola' (2 apariciones). Ya lo guardé y ya aprendí algo nuevo.
+Patron aprendido: Analicé el chat y detecté el patrón recurrente en la palabra 'estas' (2 apariciones). Ya lo guardé y ya aprendí algo nuevo.

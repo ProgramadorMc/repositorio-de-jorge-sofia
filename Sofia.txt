@@ -22,3 +22,4 @@ Patron aprendido (palabras repetidas: ola, como, estas, patron, aprendido, anali
 Patron aprendido: Analicé el chat y detecté el patrón recurrente en la palabra 'sofi' (2 apariciones). Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'mira volla'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'volla desir'. Ya lo guardé y ya aprendí algo nuevo.
+Patron aprendido: Analicé el chat y detecté el patrón de palabras 'desir algo'. Ya lo guardé y ya aprendí algo nuevo.

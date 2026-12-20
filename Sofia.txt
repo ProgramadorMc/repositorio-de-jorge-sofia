@@ -11,3 +11,4 @@ Patron aprendido: Analicé el chat y detecté el patrón de palabras 'sofia aman
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'amanesite oy'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'porque quieres'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'quieres aprende'. Ya lo guardé y ya aprendí algo nuevo.
+Patron aprendido: Analicé el chat y detecté el patrón de palabras 'aprende esas'. Ya lo guardé y ya aprendí algo nuevo.

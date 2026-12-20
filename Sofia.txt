@@ -46,3 +46,4 @@ Patron aprendido: Analicé el chat y detecté el patrón de palabras 'quiero ter
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'terminate rapido'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'rapido sofia'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón recurrente en la palabra 'eres' (2 apariciones). Ya lo guardé y ya aprendí algo nuevo.
+Patron aprendido: palabra 'sofi'

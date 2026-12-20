@@ -1,1 +1,3 @@
-
+Patron aprendido: secuencia 'comoeatas hoy'
+Patron aprendido: secuencia 'hoy veo'
+Patron aprendido: secuencia 'veo felis'

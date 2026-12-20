@@ -38,3 +38,4 @@ Patron aprendido: Analicé el chat y detecté el patrón de palabras 'atualisa v
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'vase datos'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'datos todo'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'todo puedas'. Ya lo guardé y ya aprendí algo nuevo.
+Patron aprendido: Analicé el chat y detecté el patrón de palabras 'puedas apreder'. Ya lo guardé y ya aprendí algo nuevo.

@@ -6,3 +6,4 @@ Patron aprendido: Analicé el chat y detecté el patrón de palabras 'estoy pens
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'pensado eso'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'ola sofia'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'sofia pasa'. Ya lo guardé y ya aprendí algo nuevo.
+Patron aprendido: Analicé el chat y detecté el patrón recurrente en la palabra 'sofia' (2 apariciones). Ya lo guardé y ya aprendí algo nuevo.

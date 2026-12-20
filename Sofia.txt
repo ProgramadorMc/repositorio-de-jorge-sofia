@@ -41,3 +41,4 @@ Patron aprendido: Analicé el chat y detecté el patrón de palabras 'todo pueda
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'puedas apreder'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'apreder testo'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'testo aslo'. Ya lo guardé y ya aprendí algo nuevo.
+Patron aprendido: Analicé el chat y detecté el patrón de palabras 'aslo quiero'. Ya lo guardé y ya aprendí algo nuevo.

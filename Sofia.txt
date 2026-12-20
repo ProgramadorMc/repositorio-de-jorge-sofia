@@ -17,3 +17,5 @@ Patron aprendido: Analicé el chat y detecté el patrón de palabras 'si ves'. Y
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'ves vas'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón de palabras 'vas aprendiendo'. Ya lo guardé y ya aprendí algo nuevo.
 Patron aprendido: Analicé el chat y detecté el patrón recurrente en la palabra 'si' (2 apariciones). Ya lo guardé y ya aprendí algo nuevo.
+Ola como estas
+Patron aprendido (palabras repetidas: ola, como, estas, patron, aprendido, analicé, el, chat, detecté, patrón, recurrente, en, la, palabra, apariciones, ya, lo, guardé, aprendí, algo, nuevo, de, palabras, pensado, sofia, amanesite, quieres, aprende, esas, si, ves, vas | activacion: 0.684)

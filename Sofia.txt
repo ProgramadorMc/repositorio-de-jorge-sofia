@@ -19,3 +19,4 @@ peso=0.57 | puntaje=0.52 | estes avurido porque
 peso=0.75 | puntaje=0.68 | Me gusta mucho jugar con bloques de colores en el suelo.
 peso=0.79 | puntaje=0.68 | Me gusta mirar las nubes blancas pasar por el cielo.
 peso=0.72 | puntaje=0.63 | Buenos días, espero que estés teniendo una mañana tranquila.
+peso=0.79 | puntaje=0.67 | ola soy sofia quieres jugar

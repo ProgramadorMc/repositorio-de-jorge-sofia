@@ -71,3 +71,4 @@ peso=0.68 | puntaje=0.58 | Me gusta cuando me peinan despacio porque me da sueñ
 peso=0.75 | puntaje=0.64 | Si hoy fuera mi cumpleaños, pediría un pastel de fresas gigante.
 peso=0.71 | puntaje=0.60 | Gracias por quedarte a hablar conmigo, no me gusta estar sola.
 peso=0.74 | puntaje=0.67 | .ola como estas
+peso=0.88 | puntaje=0.66 | ola soy sofia qusiera aaer algo nuevo

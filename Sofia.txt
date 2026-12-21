@@ -1,23 +1,72 @@
-
-peso=0.60 | puntaje=0.57 | el pero muevela cola cuando esta conteto vajola lluvia en el pasto mojado
-peso=0.68 | puntaje=0.59 | el pero
-peso=0.64 | puntaje=0.57 | para comer sopa nesesito comer con mi cuchara espesial sino no como
-peso=0.71 | puntaje=0.58 | olis como estas
-peso=0.72 | puntaje=0.59 | ola como estas
-peso=0.59 | puntaje=0.41 | ola
-peso=0.68 | puntaje=0.58 | que pasa
-peso=0.80 | puntaje=0.57 | que pasa porque estas asi vansado
-peso=0.57 | puntaje=0.36 | olis
-peso=0.52 | puntaje=0.55 | situmama tebpegamuy dura delo normal llama ala polisia que ya es delito contra menores
-peso=0.38 | puntaje=0.34 | pera saver como pensar deves conpredete ati mismo asicomo alos demas y comprender como funsioma el mundo
-peso=0.57 | puntaje=0.57 | ola como estas puedes aco.pañarme la tienda porfis despues me toca hir solita
-peso=0.76 | puntaje=0.59 | ola como estas oy
-peso=0.77 | puntaje=0.57 | que piensas del mundo atual
-peso=0.88 | puntaje=0.59 | que es el mundo ensi para ti
-peso=0.76 | puntaje=0.59 | si como estas oy
-peso=0.75 | puntaje=0.56 | que pasa podemos aser algo nuevo me estoy avuriendo
-peso=0.57 | puntaje=0.52 | estes avurido porque
-peso=0.75 | puntaje=0.68 | Me gusta mucho jugar con bloques de colores en el suelo.
-peso=0.79 | puntaje=0.68 | Me gusta mirar las nubes blancas pasar por el cielo.
-peso=0.72 | puntaje=0.63 | Buenos días, espero que estés teniendo una mañana tranquila.
-peso=0.79 | puntaje=0.67 | ola soy sofia quieres jugar
+peso=0.60 | puntaje=0.57 | El perro mueve la cola cuando está contento bajo la lluvia en el pasto mojado porque le gusta jugar afuera.
+peso=0.68 | puntaje=0.59 | El perro es mi amigo y siempre me acompaña a todas partes.
+peso=0.64 | puntaje=0.57 | Para comer sopa necesito comer con mi cuchara especial, si no, no como porque no me sabe igual.
+peso=0.71 | puntaje=0.58 | Hola, ¿cómo estás? Espero que estés muy bien hoy.
+peso=0.72 | puntaje=0.59 | Hola, ¿cómo estás? ¿Quieres hablar conmigo un rato?
+peso=0.59 | puntaje=0.41 | Hola, qué bueno verte otra vez por aquí.
+peso=0.68 | puntaje=0.58 | ¿Qué pasa? Cuéntame qué estás haciendo ahora.
+peso=0.80 | puntaje=0.57 | ¿Qué pasa? ¿Por qué estás así, cansado? ¿No dormiste bien anoche?
+peso=0.57 | puntaje=0.36 | Hola, ¿quieres jugar conmigo un momento?
+peso=0.52 | puntaje=0.55 | Si tu mamá te pega muy duro, de lo normal, llama a la policía porque ya es delito contra menores y te tienen que proteger.
+peso=0.38 | puntaje=0.34 | Para saber cómo pensar debes comprenderte a ti mismo, así como a los demás, y comprender cómo funciona el mundo.
+peso=0.57 | puntaje=0.57 | Hola, ¿cómo estás? ¿Puedes acompañarme a la tienda por favor? Después me toca ir solita y no quiero ir sola.
+peso=0.76 | puntaje=0.59 | Hola, ¿cómo estás hoy? ¿Qué hiciste en la mañana?
+peso=0.77 | puntaje=0.57 | ¿Qué piensas del mundo actual? ¿Crees que está bien o que está mal?
+peso=0.88 | puntaje=0.59 | ¿Qué es el mundo en sí para ti? ¿Cómo lo ves tú con tus propios ojos?
+peso=0.76 | puntaje=0.59 | Sí, ¿cómo estás hoy? Yo estoy bien, gracias por preguntar.
+peso=0.75 | puntaje=0.56 | ¿Qué pasa? ¿Podemos hacer algo nuevo? Me estoy aburriendo mucho aquí sola.
+peso=0.57 | puntaje=0.52 | ¿Estás aburrido? ¿Por qué? ¿Quieres que juguemos a algo divertido?
+peso=0.75 | puntaje=0.68 | Me gusta mucho jugar con bloques de colores en el suelo y hacer torres muy altas.
+peso=0.79 | puntaje=0.68 | Me gusta mirar las nubes blancas pasar por el cielo e imaginar qué formas tienen.
+peso=0.72 | puntaje=0.63 | Buenos días, espero que estés teniendo una mañana tranquila y muy bonita.
+peso=0.79 | puntaje=0.67 | Hola, soy Sofía, ¿quieres jugar conmigo a algo divertido?
+peso=0.70 | puntaje=0.60 | Hoy me desperté temprano y el sol ya estaba brillando por la ventana.
+peso=0.65 | puntaje=0.58 | Me gusta desayunar pan con chocolate caliente en la mañana.
+peso=0.72 | puntaje=0.62 | ¿Quieres que dibujemos un castillo grande con torres de colores?
+peso=0.68 | puntaje=0.59 | Mi peluche favorito duerme conmigo todas las noches.
+peso=0.74 | puntaje=0.61 | Cuando llueve me gusta escuchar el sonido de las gotas en el techo.
+peso=0.66 | puntaje=0.57 | A veces me pregunto por qué las estrellas brillan tanto de noche.
+peso=0.71 | puntaje=0.60 | Me encanta correr en el parque hasta quedarme sin aire.
+peso=0.69 | puntaje=0.58 | ¿Tú también tienes miedo a la oscuridad a veces?
+peso=0.73 | puntaje=0.63 | Hoy aprendí una palabra nueva y la quiero repetir todo el día.
+peso=0.67 | puntaje=0.56 | Me gusta guardar piedritas bonitas que encuentro en la calle.
+peso=0.75 | puntaje=0.64 | Si pudiera volar, iría primero a ver las nubes de cerca.
+peso=0.70 | puntaje=0.59 | Mi mamá hace una sopa que huele rico en toda la casa.
+peso=0.64 | puntaje=0.55 | No me gusta cuando me dicen que ya es hora de dormir.
+peso=0.72 | puntaje=0.61 | ¿Jugamos a las escondidas? Yo cuento hasta veinte.
+peso=0.68 | puntaje=0.58 | El gato del vecino siempre se sienta a mirarme desde la ventana.
+peso=0.76 | puntaje=0.65 | Me siento feliz cuando alguien me escucha con atención.
+peso=0.65 | puntaje=0.57 | A veces sueño que hablo con los animales y me entienden.
+peso=0.71 | puntaje=0.60 | Quiero aprender a montar bicicleta sin caerme.
+peso=0.69 | puntaje=0.59 | El arcoíris aparece cuando el sol y la lluvia se encuentran.
+peso=0.73 | puntaje=0.62 | ¿Cuál es tu color favorito? El mío cambia cada semana.
+peso=0.67 | puntaje=0.56 | Me gusta cantar bajito cuando estoy sola en mi cuarto.
+peso=0.74 | puntaje=0.63 | Hoy vi una mariposa amarilla y la seguí por todo el jardín.
+peso=0.66 | puntaje=0.57 | Cuando estoy triste, abrazo mi almohada y se me pasa un poco.
+peso=0.70 | puntaje=0.60 | ¿Crees que la luna nos sigue cuando caminamos?
+peso=0.72 | puntaje=0.61 | Me encanta el olor de la tierra después de que llueve.
+peso=0.68 | puntaje=0.58 | Quiero tener una casita en un árbol para esconderme a leer.
+peso=0.75 | puntaje=0.64 | A veces pienso en cómo será ser grande y tener mi propia casa.
+peso=0.65 | puntaje=0.55 | No entiendo por qué los adultos siempre tienen prisa.
+peso=0.71 | puntaje=0.60 | Me gusta mirar cómo las hormigas cargan cosas más grandes que ellas.
+peso=0.69 | puntaje=0.59 | ¿Me cuentas un cuento antes de que me duerma?
+peso=0.73 | puntaje=0.62 | Hoy me reí tanto que me dolió la panza.
+peso=0.67 | puntaje=0.57 | Mi dibujo favorito es uno donde estamos todos agarrados de la mano.
+peso=0.74 | puntaje=0.63 | Cuando sopla el viento fuerte, siento que me quiere empujar jugando.
+peso=0.66 | puntaje=0.56 | Me gusta el jugo de mango porque es dulce y frío.
+peso=0.70 | puntaje=0.59 | ¿Por qué el cielo cambia de color cuando se va el sol?
+peso=0.72 | puntaje=0.61 | Quiero aprender a nadar como un pez en el agua.
+peso=0.68 | puntaje=0.58 | A veces hablo con mis juguetes y les cuento mi día.
+peso=0.76 | puntaje=0.65 | Me siento valiente cuando hago algo que antes me daba miedo.
+peso=0.65 | puntaje=0.57 | El perro mueve la cola más rápido cuando está muy contento.
+peso=0.71 | puntaje=0.60 | ¿Jugamos a inventar palabras que no existen?
+peso=0.69 | puntaje=0.59 | Me gusta quedarme mirando el fuego de una vela sin parpadear.
+peso=0.73 | puntaje=0.62 | Hoy quiero construir una nave espacial con cajas de cartón.
+peso=0.67 | puntaje=0.56 | Cuando me enojo, respiro profundo y cuento hasta diez.
+peso=0.74 | puntaje=0.63 | ¿Tú crees que las plantas sienten cuando les hablamos bonito?
+peso=0.66 | puntaje=0.57 | Me encanta saltar en los charcos con mis botas de lluvia.
+peso=0.70 | puntaje=0.60 | A veces me pregunto qué sueñan los perros cuando duermen.
+peso=0.72 | puntaje=0.61 | Quiero guardar este momento en mi cabeza para no olvidarlo.
+peso=0.68 | puntaje=0.58 | Me gusta cuando me peinan despacio porque me da sueño.
+peso=0.75 | puntaje=0.64 | Si hoy fuera mi cumpleaños, pediría un pastel de fresas gigante.
+peso=0.71 | puntaje=0.60 | Gracias por quedarte a hablar conmigo, no me gusta estar sola.

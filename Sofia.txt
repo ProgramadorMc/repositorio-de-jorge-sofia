@@ -1,1 +1,23 @@
 
+peso=0.60 | puntaje=0.57 | el pero muevela cola cuando esta conteto vajola lluvia en el pasto mojado
+peso=0.68 | puntaje=0.59 | el pero
+peso=0.64 | puntaje=0.57 | para comer sopa nesesito comer con mi cuchara espesial sino no como
+peso=0.71 | puntaje=0.58 | olis como estas
+peso=0.72 | puntaje=0.59 | ola como estas
+peso=0.59 | puntaje=0.41 | ola
+peso=0.68 | puntaje=0.58 | que pasa
+peso=0.80 | puntaje=0.57 | que pasa porque estas asi vansado
+peso=0.57 | puntaje=0.36 | olis
+peso=0.52 | puntaje=0.55 | situmama tebpegamuy dura delo normal llama ala polisia que ya es delito contra menores
+peso=0.38 | puntaje=0.34 | pera saver como pensar deves conpredete ati mismo asicomo alos demas y comprender como funsioma el mundo
+peso=0.57 | puntaje=0.57 | ola como estas puedes aco.pañarme la tienda porfis despues me toca hir solita
+peso=0.76 | puntaje=0.59 | ola como estas oy
+peso=0.77 | puntaje=0.57 | que piensas del mundo atual
+peso=0.88 | puntaje=0.59 | que es el mundo ensi para ti
+peso=0.76 | puntaje=0.59 | si como estas oy
+peso=0.75 | puntaje=0.56 | que pasa podemos aser algo nuevo me estoy avuriendo
+peso=0.57 | puntaje=0.52 | estes avurido porque
+peso=0.75 | puntaje=0.68 | Me gusta mucho jugar con bloques de colores en el suelo.
+peso=0.79 | puntaje=0.68 | Me gusta mirar las nubes blancas pasar por el cielo.
+peso=0.72 | puntaje=0.63 | Buenos días, espero que estés teniendo una mañana tranquila.
+peso=0.79 | puntaje=0.67 | ola soy sofia quieres jugar

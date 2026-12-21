@@ -70,7 +70,1282 @@ peso=0.72 | puntaje=0.61 | Quiero guardar este momento en mi cabeza para no olvi
 peso=0.68 | puntaje=0.58 | Me gusta cuando me peinan despacio porque me da sueño.
 peso=0.75 | puntaje=0.64 | Si hoy fuera mi cumpleaños, pediría un pastel de fresas gigante.
 peso=0.71 | puntaje=0.60 | Gracias por quedarte a hablar conmigo, no me gusta estar sola.
-peso=0.74 | puntaje=0.67 | .ola como estas
-peso=0.88 | puntaje=0.66 | ola soy sofia qusiera aser algo nuevo
-peso=0.84 | puntaje=0.66 | ola soy jorge tu creador
-peso=0.0] | puntaje=0.00 | hola
+peso=0.66 | puntaje=0.54 | Me imagino un pintorcito, un escritorcito, un músiquito y un actorcito jugando cerquita de mí.
+peso=0.67 | puntaje=0.66 | Quiero estallar, zumbar, silbar y tararear cuando tenga un ratito libre.
+peso=0.88 | puntaje=0.55 | Inventé un cuento con una amapola, una magnolia, una palmera y una acacia, con una aventura sorpresa.
+peso=0.74 | puntaje=0.61 | En el dibujo aparecen las capitanas, las exploradoras, las inventoras y las magas por todas partes.
+peso=0.87 | puntaje=0.58 | Hoy caminé hermosamente, lindamente, preciosamente y maravillosamente por el parque con mi familia.
+peso=0.59 | puntaje=0.52 | Si pudiera, hilaría, ataría, desataría y amarraría todo el día sin parar.
+peso=0.60 | puntaje=0.59 | Nosotros barremos, tosemos, tememos y debemos juntos en la escuela.
+peso=0.58 | puntaje=0.62 | Me gustan las tablas, las castañuelas, las sonajas y las claves porque cada uno tiene algo especial.
+peso=0.61 | puntaje=0.51 | Inventé un cuento con una ladera, una cumbre, una cordillera y una sierra, con una aventura sorpresa.
+peso=0.79 | puntaje=0.58 | En mi cuaderno dibujé un inventor, un mago, un payaso y un titiritero y les puse colores alegres.
+peso=0.80 | puntaje=0.60 | El cuento de hoy fue proximísimo, distantísimo, internísimo y externísimo y me hizo reír mucho.
+peso=0.68 | puntaje=0.51 | En mi historia aparecen las botitas, las chanclitas, las alpargatitas y las hebillitas cantando bajito.
+peso=0.83 | puntaje=0.62 | Me gustan los maníes, los cacahuates, los pistachos y los anacardos porque cada uno tiene algo especial.
+peso=0.64 | puntaje=0.51 | Conté las hadas, las sirenas, las ninfas y las musas mientras jugaba en el patio.
+peso=0.76 | puntaje=0.67 | El cuento de hoy fue incomodísimo, ampliísimo, espaciosísimo y ventiladísimo y me hizo reír mucho.
+peso=0.80 | puntaje=0.67 | ¿Tú croas, corres, comes y bebes cuando estás aburrido en casa?
+peso=0.88 | puntaje=0.52 | Puse los muellitos, los puentitos, los senderitos y los caminitos en fila sobre la mesa para contarlos despacio.
+peso=0.61 | puntaje=0.58 | En mi cuaderno dibujé una giganta, una vampira, una momia y una bruja y les puse colores alegres.
+peso=0.59 | puntaje=0.59 | Dibujé un besuguito, un sargito, un pargito y un merito con caritas sonrientes y mejillas rosadas.
+peso=0.82 | puntaje=0.55 | Me imagino un pirarucú, un queso, un huevo y un arroz cerquita de mí mientras juego en el patio.
+peso=0.82 | puntaje=0.55 | Inventé nombres cariñosos para un zafirito, un topaciito, un ópalito y un cuarzito en mi cuento.
+peso=0.82 | puntaje=0.51 | Quiero aprender más sobre los mapas, los pinceles, los lienzos y los caballetes cuando vaya a la biblioteca.
+peso=0.59 | puntaje=0.51 | Conté los vecinos, los compañeros, los maestros y los profesores mientras jugaba en el patio.
+peso=0.74 | puntaje=0.50 | Ayer rompí, viví, escribí y describí hasta quedarme cansada.
+peso=0.78 | puntaje=0.58 | Guardé un científiquito, un ingenierito, un arquitectito y un abogadito en una cajita de cartón con una cinta azul.
+peso=0.85 | puntaje=0.57 | En mi cuaderno dibujé un granero, un establo, un corral y un gallinero y les puse colores alegres.
+peso=0.83 | puntaje=0.64 | Mis historias quedaron encantadores, agradables, acogedores y cómodas y las leí en voz alta.
+peso=0.67 | puntaje=0.64 | Mi historia quedó hablador, callada, reservada y sociable y quiero contarla otra vez.
+peso=0.75 | puntaje=0.61 | ¿Tú recortas, grapas, perforas y pesas cuando estás aburrido en casa?
+peso=0.69 | puntaje=0.53 | Mi historia quedó soleada, nublada, lluviosa y ventosa y quiero contarla otra vez.
+peso=0.72 | puntaje=0.59 | Mañana descansaré, levantaré, pararé y giraré si el día está bonito.
+peso=0.69 | puntaje=0.68 | Me imagino una escarchita, una heladita, una sequíita y una inundacioncita jugando cerquita de mí.
+peso=0.61 | puntaje=0.66 | A veces sueño con los grifos, los pegasos, los minotauros y los mochuelos y me despierto sonriendo.
+peso=0.73 | puntaje=0.52 | Quiero dibujar otra vez las arquitectitas, las abogaditas, las juezitas y las alcaldesitas con lápices de colores.
+peso=0.74 | puntaje=0.53 | Me encantan las panaderitas, las granjeritas, las jardineritas y las pintoritas porque se ven tiernos en el dibujo.
+peso=0.71 | puntaje=0.59 | Mi historia quedó alta, baja, gruesa y delgada y quiero contarla otra vez.
+peso=0.80 | puntaje=0.66 | En el dibujo aparecen las plantas, las flores, las montañas y las colinas por todas partes.
+peso=0.57 | puntaje=0.66 | Mis dibujos quedaron fragantes, apestosos, ruidosos y silenciosos y los guardé en mi carpeta.
+peso=0.86 | puntaje=0.53 | Si pudiera, tocaría, acariciaría, abrazaría y besaría todo el día sin parar.
+peso=0.58 | puntaje=0.58 | En mi historia aparecen los bailarincitos, los nadadorcitos, los corredorcitos y los patinadorcitos cantando bajito.
+peso=0.56 | puntaje=0.52 | Si pudiera elegir, guardaría una lenteja, una habichuela, una arveja y una zanahoria en mi caja de tesoros.
+peso=0.72 | puntaje=0.54 | Inventé un cuento con una grapadora, una perforadora, una escuadra y una calculadora, con una aventura sorpresa.
+peso=0.75 | puntaje=0.54 | A veces sueño con las empanadas, las croquetas, las albóndigas y las milanesas y me despierto sonriendo.
+peso=0.77 | puntaje=0.61 | Mis dibujos quedaron únicos, diferentes, parecidos e iguales y los guardé en mi carpeta.
+peso=0.57 | puntaje=0.62 | Mis dibujos quedaron preocupados, asustados, cobardes y tímidos y los guardé en mi carpeta.
+peso=0.85 | puntaje=0.68 | Quiero dibujar otra vez los científiquitos, los ingenieritos, los arquitectitos y los abogaditos con lápices de colores.
+peso=0.56 | puntaje=0.62 | Me imagino un romero, un tomillo, un orégano y un laurel cerquita de mí mientras juego en el patio.
+peso=0.66 | puntaje=0.58 | Quiero aprender más sobre las cigalas, las gambas, las quisquillas y las centollas cuando vaya a la biblioteca.
+peso=0.70 | puntaje=0.51 | Ellos sufren, pulen, sacuden y aplauden mientras yo los miro desde la ventana.
+peso=0.76 | puntaje=0.52 | Me imagino una galletita, una rosquillita, una donita y una paletita jugando cerquita de mí.
+peso=0.83 | puntaje=0.52 | Si pudiera elegir, guardaría una toronja, una piña, una sandía y una papaya en mi caja de tesoros.
+peso=0.76 | puntaje=0.60 | ¿Tú golpeas, palmeas, chasqueas y rechinas cuando estás aburrido en casa?
+peso=0.56 | puntaje=0.52 | Inventé un cuento con un bongó, una vaca, una oveja y una cabra, con una aventura sorpresa.
+peso=0.71 | puntaje=0.57 | Me imagino una tormenta, una brisa, una niebla y una neblina cerquita de mí mientras juego en el patio.
+peso=0.60 | puntaje=0.52 | Hoy caminé divertidamente, graciosamente, chistosamente y traviesamente por el parque con mi familia.
+peso=0.63 | puntaje=0.65 | Conté las oficinas, las bibliotecas, las despensas y las terrazas mientras jugaba en el patio.
+peso=0.60 | puntaje=0.64 | Mis dibujos quedaron estupendos, fabulosos, extraordinarios y sorprendentes y los guardé en mi carpeta.
+peso=0.59 | puntaje=0.65 | El cuento de hoy fue sanísimo, heridísimo, mareadísimo y aturdidísimo y me hizo reír mucho.
+peso=0.80 | puntaje=0.66 | Hoy vi un vivero, un chaleco, un suéter y un jersey en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.68 | puntaje=0.68 | ¿Ayer estallaste, zumbaste, silbaste y tarareaste con tus amigos en el parque?
+peso=0.69 | puntaje=0.61 | Quiero dibujar otra vez los cominitos, los curryitos, los pimentoncitos y los vinagritos con lápices de colores.
+peso=0.82 | puntaje=0.53 | ¿Tú achicas, alargas, acortas y ensanchas cuando estás aburrido en casa?
+peso=0.57 | puntaje=0.62 | Quiero dibujar otra vez las papitas, las patatitas, las cebollitas y las lechugitas con lápices de colores.
+peso=0.62 | puntaje=0.54 | ¿Tú hablas, gritas, susurras y murmuras cuando estás aburrido en casa?
+peso=0.71 | puntaje=0.53 | Me encantan las hierbitas, las malezitas, las enredaderitas y las hiedritas porque se ven tiernos en el dibujo.
+peso=0.64 | puntaje=0.54 | ¿Tú preguntas, contestas, explicas y narras cuando estás aburrido en casa?
+peso=0.58 | puntaje=0.65 | Quiero emitir, omitir, recibir y percibir cuando tenga un ratito libre.
+peso=0.83 | puntaje=0.63 | Hoy caminé atrevidamente, curiosamente, distraídamente y atentamente por el parque con mi familia.
+peso=0.70 | puntaje=0.67 | Nosotros doblamos, armamos, creamos e inventamos juntos en la escuela.
+peso=0.73 | puntaje=0.60 | En el dibujo aparecen las mermeladas, las mieles, las leches y las cremas por todas partes.
+peso=0.56 | puntaje=0.56 | Nosotros achicamos, alargamos, acortamos y ensanchamos juntos en la escuela.
+peso=0.62 | puntaje=0.62 | Me gustan los hurones, los visones, los antílopes y los tapires porque cada uno tiene algo especial.
+peso=0.87 | puntaje=0.61 | Guardé una cigalita, una gambita, una quisquillita y una centollita en una cajita de cartón con una cinta azul.
+peso=0.66 | puntaje=0.65 | Estoy cantando, bailando, saltando y nadando sin hacer mucho ruido.
+peso=0.58 | puntaje=0.64 | En mi historia aparecen los condorcitos, los albatrositos, los petrelitos y los frailecillitos cantando bajito.
+peso=0.56 | puntaje=0.67 | En el dibujo aparecen las carnicerías, las pescaderías, las fruterías y las verdulerías por todas partes.
+peso=0.80 | puntaje=0.68 | Dibujé una hierbita, una malezita, una enredaderita y una hiedrita con caritas sonrientes y mejillas rosadas.
+peso=0.71 | puntaje=0.62 | Estoy empujando, tirando, arrastrando y cargando sin hacer mucho ruido.
+peso=0.68 | puntaje=0.64 | En mi historia aparecen las caracolitas, las conchitas, las lapitas y las cañaíllitas cantando bajito.
+peso=0.73 | puntaje=0.58 | En el dibujo aparecen los moños, los listones, los confetis y los arboles por todas partes.
+peso=0.82 | puntaje=0.67 | Guardé un pueblito, un barriito, un centrito y un mercadito en una cajita de cartón con una cinta azul.
+peso=0.64 | puntaje=0.55 | Me encantan los intestinitos, los huesitos, los músculitos y los nerviitos porque se ven tiernos en el dibujo.
+peso=0.88 | puntaje=0.56 | En el dibujo aparecen las zampoñas, las ocarinas, las dulzainas y las gaitas por todas partes.
+peso=0.67 | puntaje=0.60 | A veces sueño con las galletas, las rosquillas, las donas y las paletas y me despierto sonriendo.
+peso=0.65 | puntaje=0.58 | Mañana tragaré, chuparé, notaré y fabricaré si el día está bonito.
+peso=0.64 | puntaje=0.58 | En el dibujo aparecen los escorpiones, los murciélagos, los camellos y los canguros por todas partes.
+peso=0.81 | puntaje=0.64 | Me encantan los gansitos, los ibisitos, los chorlititos y los charrancitos porque se ven tiernos en el dibujo.
+peso=0.86 | puntaje=0.67 | El cuento de hoy fue oscurísimo, clarísimo, sombriísimo y radiantísimo y me hizo reír mucho.
+peso=0.64 | puntaje=0.64 | El cuento de hoy fue durísimo, flexiblísimo, rigidísimo y elástiquísimo y me hizo reír mucho.
+peso=0.78 | puntaje=0.61 | En el dibujo aparecen los viveros, los chalecos, los sueteres y los jerseyes por todas partes.
+peso=0.71 | puntaje=0.67 | El cuento de hoy fue frontalísimo, traserísimo, delanterísimo e izquierdísimo y me hizo reír mucho.
+peso=0.74 | puntaje=0.67 | Ayer canté, bailé, salté y nadé hasta quedarme cansada.
+peso=0.58 | puntaje=0.56 | En mi historia aparecen las mesetitas, las llanuritas, las praderitas y las sabanitas cantando bajito.
+peso=0.59 | puntaje=0.63 | Si pudiera elegir, guardaría una cadera, una pierna, una rodilla y una pantorrilla en mi caja de tesoros.
+peso=0.70 | puntaje=0.56 | Quiero hilar, atar, desatar y amarrar cuando tenga un ratito libre.
+peso=0.66 | puntaje=0.59 | Inventé nombres cariñosos para una merluzita, una lubinita, una doradita y una corvinita en mi cuento.
+peso=0.65 | puntaje=0.59 | Ellos hilan, atan, desatan y amarran mientras yo los miro desde la ventana.
+peso=0.76 | puntaje=0.50 | ¿Tú imaginas, miras, observas y escuchas cuando estás aburrido en casa?
+peso=0.62 | puntaje=0.59 | En mi cuaderno dibujé un congrio, un bacalao, un lenguado y un rodaballo y les puse colores alegres.
+peso=0.77 | puntaje=0.61 | Cuando era más pequeña, viajaba, exploraba, buscaba y señalaba en el patio de la escuela.
+peso=0.79 | puntaje=0.58 | Me encantan los algodoncitos, los linitos, los cueritos y los terciopelitos porque se ven tiernos en el dibujo.
+peso=0.85 | puntaje=0.64 | Inventé nombres cariñosos para un marcito, un arroyito, un manantialito y un glaciarcito en mi cuento.
+peso=0.72 | puntaje=0.60 | Me gustan las fotógrafas, las locutoras, las presentadoras y las guardianas porque cada uno tiene algo especial.
+peso=0.82 | puntaje=0.55 | A veces sueño con los velos, los pañuelos, los mocasines y los tacones y me despierto sonriendo.
+peso=0.64 | puntaje=0.59 | En el dibujo aparecen los charangos, los oboes, los fagotes y los cornos por todas partes.
+peso=0.72 | puntaje=0.51 | Mi dibujo quedó frágil, resistente, fuerte y débil y lo pegué en la pared.
+peso=0.72 | puntaje=0.67 | Mi historia quedó atrevida, curiosa, distraída y atenta y quiero contarla otra vez.
+peso=0.84 | puntaje=0.60 | Puse los abejorritos, los moscardoncitos, los tábanitos y los mosquititos en fila sobre la mesa para contarlos despacio.
+peso=0.78 | puntaje=0.57 | Cuando era más pequeña, espumaba, brillaba, alumbraba e iluminaba en el patio de la escuela.
+peso=0.57 | puntaje=0.65 | Estoy lavando, secando, limpiando y planchando sin hacer mucho ruido.
+peso=0.73 | puntaje=0.61 | En mi cuaderno dibujé un instituto, un liceo, un restaurante y un bar y les puse colores alegres.
+peso=0.75 | puntaje=0.68 | Dibujé un eclipsito, un amanecercito, un atardecercito y un crepúsculito con caritas sonrientes y mejillas rosadas.
+peso=0.65 | puntaje=0.60 | Mis historias quedaron rotas, enteras, nuevas y viejas y las leí en voz alta.
+peso=0.79 | puntaje=0.62 | Mis historias quedaron deliciosas, amargas, saladas y ácidas y las leí en voz alta.
+peso=0.85 | puntaje=0.51 | Cuando era más pequeña, emitía, omitía, recibía y percibía en el patio de la escuela.
+peso=0.81 | puntaje=0.51 | A veces sueño con los panaderos, los carteros, los granjeros y los jardineros y me despierto sonriendo.
+peso=0.65 | puntaje=0.56 | En mi cuaderno dibujé un maní, un cacahuate, un pistacho y un anacardo y les puse colores alegres.
+peso=0.81 | puntaje=0.66 | Mis dibujos quedaron leales, cariñosos, tiernos y serios y los guardé en mi carpeta.
+peso=0.73 | puntaje=0.60 | Quiero aprender más sobre las plazas, las esquinas, las aceras y las veredas cuando vaya a la biblioteca.
+peso=0.77 | puntaje=0.50 | Me imagino un chamancito, un profetito, un santito y un angelito jugando cerquita de mí.
+peso=0.67 | puntaje=0.58 | Me imagino un búfalo, un bisonte, un alce y un reno cerquita de mí mientras juego en el patio.
+peso=0.57 | puntaje=0.56 | Hoy caminé toscamente, elegantemente, descuidadamente y coquetamente por el parque con mi familia.
+peso=0.64 | puntaje=0.52 | Puse las perritas, las leonitas, las tigresitas y las ositas en fila sobre la mesa para contarlos despacio.
+peso=0.61 | puntaje=0.57 | Mis dibujos quedaron temporales, permanentes, fugaces y duraderos y los guardé en mi carpeta.
+peso=0.77 | puntaje=0.65 | Hoy vi una batería, una armónica, una maraca y una pandereta en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.66 | puntaje=0.64 | El cuento de hoy fue distintísimo, semejantísimo, opuestísimo y contrariísimo y me hizo reír mucho.
+peso=0.79 | puntaje=0.52 | Me gustan las lavandas, las azucenas, las dalias y las hortensias porque cada uno tiene algo especial.
+peso=0.62 | puntaje=0.66 | A veces sueño con los motoristas, los aviadores, los piratas y los vikingos y me despierto sonriendo.
+peso=0.60 | puntaje=0.61 | Me encantan las liritas, las cítaritas, las mandolinitas y las quenitas porque se ven tiernos en el dibujo.
+peso=0.74 | puntaje=0.65 | El cuento de hoy fue pegajosísimo, resbaladizísimo, sequísimo y humedísimo y me hizo reír mucho.
+peso=0.81 | puntaje=0.65 | ¿Ayer espumaste, brillaste, alumbraste e iluminaste con tus amigos en el parque?
+peso=0.60 | puntaje=0.63 | Hoy caminé misteriosamente, extrañamente, comúnmente y especialmente por el parque con mi familia.
+peso=0.85 | puntaje=0.62 | Mis dibujos quedaron empapados, calientes, tibios y ardientes y los guardé en mi carpeta.
+peso=0.87 | puntaje=0.51 | El cuento de hoy fue divertidísimo, graciosísimo, chistosísimo y traviesísimo y me hizo reír mucho.
+peso=0.70 | puntaje=0.67 | Puse los locutorcitos, los presentadorcitos, los detectivitos y los guardiancitos en fila sobre la mesa para contarlos despacio.
+peso=0.65 | puntaje=0.56 | Inventé un cuento con un ceramista, un artesano, un joyero y un relojero, con una aventura sorpresa.
+peso=0.65 | puntaje=0.57 | Mañana deslizaré, patinaré, escalaré y treparé si el día está bonito.
+peso=0.69 | puntaje=0.59 | Ellos leen, aprenden, comprenden y responden mientras yo los miro desde la ventana.
+peso=0.63 | puntaje=0.59 | En el dibujo aparecen los lápices, los bolígrafos, los marcadores y los borradores por todas partes.
+peso=0.86 | puntaje=0.56 | Ellos recortan, grapan, perforan y pesan mientras yo los miro desde la ventana.
+peso=0.63 | puntaje=0.67 | Inventé un cuento con una payasa, una titiritera, una poetisa y una dramaturga, con una aventura sorpresa.
+peso=0.78 | puntaje=0.64 | Puse las ballenitas, las langostitas, las truchitas y las sardinitas en fila sobre la mesa para contarlos despacio.
+peso=0.85 | puntaje=0.68 | En mi historia aparecen los triceratopsitos, los velociraptorcitos, los brontosauriitos y los estegosauriitos cantando bajito.
+peso=0.65 | puntaje=0.50 | Quiero dibujar otra vez los pendientitos, los brazaletitos, los llaveritos y los bolsitos con lápices de colores.
+peso=0.79 | puntaje=0.62 | Inventé un cuento con un enano, un gigante, un ogro y un vampiro, con una aventura sorpresa.
+peso=0.68 | puntaje=0.66 | Conté los científicos, los ingenieros, los arquitectos y los abogados mientras jugaba en el patio.
+peso=0.82 | puntaje=0.60 | En el dibujo aparecen las navajas, las coquinas, las chirlas y las tellinas por todas partes.
+peso=0.75 | puntaje=0.58 | Mi dibujo quedó completo, incompleto, total y parcial y lo pegué en la pared.
+peso=0.61 | puntaje=0.55 | Quiero aprender más sobre los cargadores, los cables, los enchufes y los interruptores cuando vaya a la biblioteca.
+peso=0.79 | puntaje=0.59 | Conté los bongos, las vacas, las ovejas y las cabras mientras jugaba en el patio.
+peso=0.72 | puntaje=0.62 | Cuando era más pequeña, leía, aprendía, comprendía y respondía en el patio de la escuela.
+peso=0.86 | puntaje=0.52 | Yo emito, omito, recibo y percibo cuando estoy contenta y tranquila.
+peso=0.58 | puntaje=0.64 | Quiero aprender más sobre las diosas, las valquirias, las amazonas y las barajas cuando vaya a la biblioteca.
+peso=0.62 | puntaje=0.60 | Si pudiera elegir, guardaría un hombro, un brazo, un codo y un dedo en mi caja de tesoros.
+peso=0.72 | puntaje=0.62 | Mis dibujos quedaron solitarios, amistosos, hostiles y pacíficos y los guardé en mi carpeta.
+peso=0.76 | puntaje=0.57 | Dibujé un cuervito, un cisnito, un flamencito y un pelícanito con caritas sonrientes y mejillas rosadas.
+peso=0.75 | puntaje=0.67 | Mis historias quedaron empapadas, calientes, tibias y ardientes y las leí en voz alta.
+peso=0.83 | puntaje=0.58 | Mis dibujos quedaron habladores, callados, reservados y sociables y los guardé en mi carpeta.
+peso=0.79 | puntaje=0.55 | Ayer tragué, chupé, noté y fabriqué hasta quedarme cansada.
+peso=0.86 | puntaje=0.50 | En mi historia aparecen las fichitas, las copitas, las medallitas y las pruebitas cantando bajito.
+peso=0.74 | puntaje=0.64 | Yo recorto, grapo, perforo y peso cuando estoy contenta y tranquila.
+peso=0.85 | puntaje=0.60 | ¿Ayer descubriste, subiste, partiste y compartiste con tus amigos en el parque?
+peso=0.72 | puntaje=0.61 | Me imagino un chorizo, un bistec, un filete y un guiso cerquita de mí mientras juego en el patio.
+peso=0.80 | puntaje=0.57 | Ayer emprendí, absorbí, lamí y sorbí hasta quedarme cansada.
+peso=0.76 | puntaje=0.55 | Mis historias quedaron divertidas, graciosas, chistosas y traviesas y las leí en voz alta.
+peso=0.58 | puntaje=0.51 | Inventé nombres cariñosos para un globito, un tamborcito, un pianito y un violincito en mi cuento.
+peso=0.61 | puntaje=0.57 | Puse los pulgarcitos, los pechitos, los estómagitos y los ombligitos en fila sobre la mesa para contarlos despacio.
+peso=0.59 | puntaje=0.64 | Yo descanso, levanto, paro y giro cuando estoy contenta y tranquila.
+peso=0.78 | puntaje=0.57 | Inventé un cuento con una cucaracha, una pulga, una garrapata y una lombriz, con una aventura sorpresa.
+peso=0.61 | puntaje=0.57 | Nosotros calculamos, sumamos, restamos y multiplicamos juntos en la escuela.
+peso=0.84 | puntaje=0.65 | Cuando era más pequeña, descansaba, levantaba, paraba y giraba en el patio de la escuela.
+peso=0.78 | puntaje=0.57 | Ayer agité, vibré, roté y volteé hasta quedarme cansada.
+peso=0.83 | puntaje=0.59 | Inventé un cuento con un mejillón, un cordero, un ternero y un potro, con una aventura sorpresa.
+peso=0.66 | puntaje=0.66 | En el dibujo aparecen los iceberges, los desiertos, los canones y los acantilados por todas partes.
+peso=0.77 | puntaje=0.51 | Ayer cumplí, suplí, abrí y cubrí hasta quedarme cansada.
+peso=0.57 | puntaje=0.59 | Me imagino una cacatúita, una alondrita, una avefríita y una espátulita jugando cerquita de mí.
+peso=0.81 | puntaje=0.58 | Mi historia quedó dura, flexible, rígida y elástica y quiero contarla otra vez.
+peso=0.73 | puntaje=0.52 | ¿Ayer saludaste, visitaste, invitaste y ayudaste con tus amigos en el parque?
+peso=0.75 | puntaje=0.57 | Puse las villanitas, las heroínitas, las elfitas y las enanitas en fila sobre la mesa para contarlos despacio.
+peso=0.67 | puntaje=0.54 | A veces sueño con los petróleos, los gas, los oxígenos y los hidrógenos y me despierto sonriendo.
+peso=0.75 | puntaje=0.65 | En el dibujo aparecen los pinones, los ajos, los apios y los brócolis por todas partes.
+peso=0.73 | puntaje=0.61 | En mi cuaderno dibujé una lira, una cítara, una mandolina y una quena y les puse colores alegres.
+peso=0.73 | puntaje=0.63 | Ellos dependen, ofenden, pretenden y corresponden mientras yo los miro desde la ventana.
+peso=0.78 | puntaje=0.50 | Mi dibujo quedó tosco, elegante, descuidado y coqueto y lo pegué en la pared.
+peso=0.87 | puntaje=0.59 | Yo relato, nombro, deletreo y pronuncio cuando estoy contenta y tranquila.
+peso=0.57 | puntaje=0.63 | Me encantan los juececitos, los alcalditos, los presidentitos y los reyitos porque se ven tiernos en el dibujo.
+peso=0.80 | puntaje=0.57 | Mi historia quedó sana, herida, mareada y aturdida y quiero contarla otra vez.
+peso=0.75 | puntaje=0.51 | Me imagino un hamstercito, un sapito, un lagartito y un cocodrilito jugando cerquita de mí.
+peso=0.79 | puntaje=0.62 | Cuando era más pequeña, metía, prometía, cometía y sorprendía en el patio de la escuela.
+peso=0.82 | puntaje=0.59 | Guardé una burbujita, una ramita, una raícecita y una cortezita en una cajita de cartón con una cinta azul.
+peso=0.85 | puntaje=0.57 | Mañana resistiré, desistiré, asistiré y existiré si el día está bonito.
+peso=0.55 | puntaje=0.52 | Inventé un cuento con un aguacate, un limón, un melón y un plátano, con una aventura sorpresa.
+peso=0.66 | puntaje=0.54 | Mis dibujos quedaron presumidos, sencillos, complicados y simples y los guardé en mi carpeta.
+peso=0.63 | puntaje=0.52 | En mi historia aparecen los floristitos, los pescadorcitos, los cazadorcitos y los lenadorcitos cantando bajito.
+peso=0.76 | puntaje=0.66 | Quiero dibujar otra vez los viveritos, los chalecitos, los suetercitos y los jerseyitos con lápices de colores.
+peso=0.86 | puntaje=0.56 | Estoy metiendo, prometiendo, cometiendo y sorprendiendo sin hacer mucho ruido.
+peso=0.71 | puntaje=0.59 | Mis historias quedaron groseras, generosas, egoístas y humildes y las leí en voz alta.
+peso=0.75 | puntaje=0.63 | Me gustan las perdices, las codornices, las pavas y las patas porque cada uno tiene algo especial.
+peso=0.69 | puntaje=0.50 | Me imagino un cormorán, un alcatraz, un guacamayo y un perico cerquita de mí mientras juego en el patio.
+peso=0.65 | puntaje=0.50 | Si pudiera elegir, guardaría una silla, una cama, una manta y una cobija en mi caja de tesoros.
+peso=0.78 | puntaje=0.67 | Mi dibujo quedó útil, inútil, importante y valioso y lo pegué en la pared.
+peso=0.74 | puntaje=0.62 | Me encantan las pimientitas, las mostazitas, las mayonesitas y las salsitas porque se ven tiernos en el dibujo.
+peso=0.74 | puntaje=0.68 | Quiero aprender más sobre los floristas, los pescadores, los cazadores y los lenadores cuando vaya a la biblioteca.
+peso=0.61 | puntaje=0.60 | Hoy caminé solitariamente, amistosamente, hostilmente y pacíficamente por el parque con mi familia.
+peso=0.66 | puntaje=0.58 | Hoy vi una merluza, una lubina, una dorada y una corvina en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.62 | puntaje=0.64 | Ellos retroceden, acceden, exceden y suceden mientras yo los miro desde la ventana.
+peso=0.66 | puntaje=0.55 | A veces sueño con los chorizos, los bisteces, los filetes y los guisos y me despierto sonriendo.
+peso=0.83 | puntaje=0.50 | Mañana gatearé, marcharé, desfilaré y pasearé si el día está bonito.
+peso=0.61 | puntaje=0.67 | Mañana calcularé, sumaré, restaré y multiplicaré si el día está bonito.
+peso=0.77 | puntaje=0.54 | Me imagino una selva, una jungla, una tundra y una taiga cerquita de mí mientras juego en el patio.
+peso=0.59 | puntaje=0.62 | Nosotros emprendemos, absorbemos, lamemos y sorbemos juntos en la escuela.
+peso=0.82 | puntaje=0.68 | Mis dibujos quedaron alegres, tristes, felices y enojados y los guardé en mi carpeta.
+peso=0.86 | puntaje=0.64 | Dibujé una llamita, una alpacita, una vicuñita y una gacelita con caritas sonrientes y mejillas rosadas.
+peso=0.58 | puntaje=0.64 | En mi cuaderno dibujé una arquitecta, una abogada, una jueza y una alcaldesa y les puse colores alegres.
+peso=0.69 | puntaje=0.60 | Quiero aprender más sobre los pollos, los pescados, los jamones y los tocinos cuando vaya a la biblioteca.
+peso=0.56 | puntaje=0.50 | Ayer viajé, exploré, busqué y señalé hasta quedarme cansada.
+peso=0.72 | puntaje=0.62 | Inventé nombres cariñosos para una computadorita, una tabletita, una cámarita y una grabadorita en mi cuento.
+peso=0.64 | puntaje=0.67 | Quiero aprender más sobre las minas, las canteras, las dunas y las nieves cuando vaya a la biblioteca.
+peso=0.57 | puntaje=0.66 | Me imagino un pelo, un cabello, un vello y un bigote cerquita de mí mientras juego en el patio.
+peso=0.86 | puntaje=0.52 | Dibujé una lirita, una cítarita, una mandolinita y una quenita con caritas sonrientes y mejillas rosadas.
+peso=0.82 | puntaje=0.61 | Si pudiera elegir, guardaría una herrera, una zapatera, una modista y una peluquera en mi caja de tesoros.
+peso=0.69 | puntaje=0.58 | Hoy caminé nevadamente, heladamente y calurosamente por el parque con mi familia.
+peso=0.73 | puntaje=0.67 | Hoy vi una bañera, una ducha, una regadera y una llave en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.80 | puntaje=0.59 | Me encantan las pastitas, las lasañitas, las hamburguesitas y las salchichitas porque se ven tiernos en el dibujo.
+peso=0.70 | puntaje=0.53 | Mis historias quedaron altas, bajas, gruesas y delgadas y las leí en voz alta.
+peso=0.73 | puntaje=0.65 | Me imagino una cartita, una fotita, una fotografíita y una pinturita jugando cerquita de mí.
+peso=0.76 | puntaje=0.61 | Cuando era más pequeña, reparaba, arreglaba, dañaba y estropeaba en el patio de la escuela.
+peso=0.70 | puntaje=0.68 | ¿Ayer viajaste, exploraste, buscaste y señalaste con tus amigos en el parque?
+peso=0.83 | puntaje=0.59 | En mi historia aparecen las empanaditas, las croquetitas, las albóndigitas y las milanesitas cantando bajito.
+peso=0.77 | puntaje=0.65 | Hoy vi una camelia, una gardenia, una petunia y una begonia en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.63 | puntaje=0.61 | ¿Tú caminas, dibujas, pintas y cocinas cuando estás aburrido en casa?
+peso=0.64 | puntaje=0.64 | Ellos descargan, bajan, entran y llegan mientras yo los miro desde la ventana.
+peso=0.65 | puntaje=0.67 | El cuento de hoy fue fragantísimo, apestosísimo, ruidosísimo y silenciosísimo y me hizo reír mucho.
+peso=0.78 | puntaje=0.60 | Estoy imaginando, mirando, observando y escuchando sin hacer mucho ruido.
+peso=0.74 | puntaje=0.61 | ¿Ayer cantaste, bailaste, saltaste y nadaste con tus amigos en el parque?
+peso=0.64 | puntaje=0.50 | Mis historias quedaron cuadradas, triangulares, rectangulares y ovaladas y las leí en voz alta.
+peso=0.70 | puntaje=0.55 | ¿Ayer gateaste, marchaste, desfilaste y paseaste con tus amigos en el parque?
+peso=0.71 | puntaje=0.54 | Quiero saludar, visitar, invitar y ayudar cuando tenga un ratito libre.
+peso=0.62 | puntaje=0.68 | Quiero aprender más sobre los gansos, los ibis, los chorlitos y los charranes cuando vaya a la biblioteca.
+peso=0.67 | puntaje=0.63 | Ayer metí, prometí, cometí y sorprendí hasta quedarme cansada.
+peso=0.60 | puntaje=0.52 | Mañana hornearé, mezclaré, cortaré y pegaré si el día está bonito.
+peso=0.78 | puntaje=0.58 | Quiero dibujar otra vez las gallinitas, las tortugitas, las ranitas y las serpientitas con lápices de colores.
+peso=0.81 | puntaje=0.50 | Yo leo, aprendo, comprendo y respondo cuando estoy contenta y tranquila.
+peso=0.71 | puntaje=0.61 | Inventé nombres cariñosos para un floristito, un pescadorcito, un cazadorcito y un lenadorcito en mi cuento.
+peso=0.62 | puntaje=0.63 | Me encantan las cocinitas, las salitas, las habitacioncitas y las recámaritas porque se ven tiernos en el dibujo.
+peso=0.61 | puntaje=0.52 | ¿Ayer prohibiste, exhibiste, decidiste y coincidiste con tus amigos en el parque?
+peso=0.60 | puntaje=0.51 | Me imagino un contrabajo, un violonchelo, un rabel y un salterio cerquita de mí mientras juego en el patio.
+peso=0.68 | puntaje=0.64 | Dibujé una escobita, una fregonita, una cubetita y una toallita con caritas sonrientes y mejillas rosadas.
+peso=0.61 | puntaje=0.55 | Me imagino una minerita, una obrerita, una campesinita y una pastorita jugando cerquita de mí.
+peso=0.66 | puntaje=0.54 | Mis historias quedaron utiles, inutiles, importantes y valiosas y las leí en voz alta.
+peso=0.84 | puntaje=0.65 | Mis dibujos quedaron próximos, distantes, internos y externos y los guardé en mi carpeta.
+peso=0.59 | puntaje=0.62 | Me encantan los golitos, los tantitos, los puntitos y los torneitos porque se ven tiernos en el dibujo.
+peso=0.85 | puntaje=0.50 | Inventé nombres cariñosos para una sábanita, una colchita, una cortinita y una alfombrita en mi cuento.
+peso=0.68 | puntaje=0.50 | Mis historias quedaron frescas, templadas, brillantes y metálicas y las leí en voz alta.
+peso=0.65 | puntaje=0.52 | Hoy caminé correctamente, incorrectamente, exactamente y aproximadamente por el parque con mi familia.
+peso=0.70 | puntaje=0.54 | Mi dibujo quedó fragante, apestoso, ruidoso y silencioso y lo pegué en la pared.
+peso=0.79 | puntaje=0.57 | Hoy vi una lechuza, una paloma, una abeja y una araña en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.58 | puntaje=0.60 | Mi historia quedó llena, profunda, cercana y lejana y quiero contarla otra vez.
+peso=0.80 | puntaje=0.54 | A veces sueño con los romeros, los tomillos, los oréganos y los laureles y me despierto sonriendo.
+peso=0.68 | puntaje=0.63 | En mi historia aparecen las esculturitas, las guitarritas, las flautitas y las trompetitas cantando bajito.
+peso=0.87 | puntaje=0.60 | En mi cuaderno dibujé un pingüino, un tiburón, un delfín y un pulpo y les puse colores alegres.
+peso=0.75 | puntaje=0.56 | Puse los gorritos, los abrigitos, los pantaloncitos y los vestiditos en fila sobre la mesa para contarlos despacio.
+peso=0.69 | puntaje=0.56 | Inventé nombres cariñosos para un merenguito, un sofaito, un silloncito y un escritoriito en mi cuento.
+peso=0.71 | puntaje=0.55 | Mañana recortaré, graparé, perforaré y pesaré si el día está bonito.
+peso=0.66 | puntaje=0.51 | Yo rompo, vivo, escribo y describo cuando estoy contenta y tranquila.
+peso=0.58 | puntaje=0.66 | Hoy vi una planta, una flor, una montaña y una colina en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.66 | puntaje=0.67 | Mis historias quedaron furiosas, calmadas, tranquilas y nerviosas y las leí en voz alta.
+peso=0.63 | puntaje=0.57 | Mi historia quedó rosada, dorada, plateada y celeste y quiero contarla otra vez.
+peso=0.84 | puntaje=0.58 | Mis historias quedaron superiores, inferiores, centrales y laterales y las leí en voz alta.
+peso=0.77 | puntaje=0.64 | ¿Tú dependes, ofendes, pretendes y correspondes cuando estás aburrido en casa?
+peso=0.68 | puntaje=0.54 | Hoy vi una carnicería, una pescadería, una frutería y una verdulería en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.55 | puntaje=0.66 | El cuento de hoy fue nevadísimo, heladísimo y calurosísimo y me hizo reír mucho.
+peso=0.74 | puntaje=0.64 | Dibujé un poetito, un novelistito, un dramaturgito y un escultorcito con caritas sonrientes y mejillas rosadas.
+peso=0.87 | puntaje=0.66 | Inventé nombres cariñosos para una olita, una mareita, una corrientita y una espumita en mi cuento.
+peso=0.75 | puntaje=0.52 | Me imagino una oficinita, una bibliotecita, una despensita y una terrazita jugando cerquita de mí.
+peso=0.74 | puntaje=0.59 | Me imagino una sillita, una camita, una mantita y una cobijita jugando cerquita de mí.
+peso=0.58 | puntaje=0.50 | Nosotros descargamos, bajamos, entramos y llegamos juntos en la escuela.
+peso=0.66 | puntaje=0.57 | Me imagino una ficha, una copa, una medalla y una prueba cerquita de mí mientras juego en el patio.
+peso=0.84 | puntaje=0.68 | Me encantan los petróleitos, los gasitos, los oxígenitos y los hidrógenitos porque se ven tiernos en el dibujo.
+peso=0.85 | puntaje=0.56 | Si pudiera, crujiría y batiría todo el día sin parar.
+peso=0.83 | puntaje=0.57 | Mi historia quedó obediente, ordenada, desordenada y puntual y quiero contarla otra vez.
+peso=0.67 | puntaje=0.60 | Inventé un cuento con una pera, una uva, una naranja y una mandarina, con una aventura sorpresa.
+peso=0.56 | puntaje=0.62 | ¿Tú repartes, permites, admites y transmites cuando estás aburrido en casa?
+peso=0.57 | puntaje=0.61 | El cuento de hoy fue fresquísimo, templadísimo, brillantísimo y metáliquísimo y me hizo reír mucho.
+peso=0.80 | puntaje=0.51 | Si pudiera, escondería, vendería, cosería y tejería todo el día sin parar.
+peso=0.76 | puntaje=0.59 | Dibujé un petróleito, un gasito, un oxígenito y un hidrógenito con caritas sonrientes y mejillas rosadas.
+peso=0.67 | puntaje=0.64 | En mi cuaderno dibujé un milano, un azor, un cernícalo y un buitre y les puse colores alegres.
+peso=0.65 | puntaje=0.53 | Me gustan las escobas, las fregonas, las cubetas y las toallas porque cada uno tiene algo especial.
+peso=0.69 | puntaje=0.57 | Si pudiera, dependería, ofendería, pretendería y correspondería todo el día sin parar.
+peso=0.82 | puntaje=0.54 | Me imagino una herramienta, una tuerca, una arandela y una bisagra cerquita de mí mientras juego en el patio.
+peso=0.68 | puntaje=0.64 | En mi historia aparecen las corredoritas, las patinadoritas, las científiquitas y las ingenieritas cantando bajito.
+peso=0.70 | puntaje=0.56 | Nosotros deslizamos, patinamos, escalamos y trepamos juntos en la escuela.
+peso=0.60 | puntaje=0.56 | Cuando era más pequeña, horneaba, mezclaba, cortaba y pegaba en el patio de la escuela.
+peso=0.73 | puntaje=0.64 | El cuento de hoy fue complejísimo, facilísimo, dificilísimo y posiblísimo y me hizo reír mucho.
+peso=0.88 | puntaje=0.60 | En el dibujo aparecen las columnas, las mandíbulas, las encías y las salivas por todas partes.
+peso=0.71 | puntaje=0.64 | El cuento de hoy fue temidísimo, respetadísimo, admiradísimo y bonitísimo y me hizo reír mucho.
+peso=0.70 | puntaje=0.55 | Cuando era más pequeña, crujía y batía en el patio de la escuela.
+peso=0.78 | puntaje=0.65 | Puse los monasteriitos, los conventitos, los cementeriitos y los molinitos en fila sobre la mesa para contarlos despacio.
+peso=0.62 | puntaje=0.65 | Inventé un cuento con una esquiadora, una buceadora, una escaladora y una montañera, con una aventura sorpresa.
+peso=0.57 | puntaje=0.53 | Me imagino un ancianito, un senorcito, un caballerito y un amiguito jugando cerquita de mí.
+peso=0.67 | puntaje=0.66 | Mis dibujos quedaron torcidos, huecos, sólidos y vacíos y los guardé en mi carpeta.
+peso=0.71 | puntaje=0.56 | Dibujé un librerito, un espejito, un cuadrito y un relojito con caritas sonrientes y mejillas rosadas.
+peso=0.63 | puntaje=0.58 | Hoy caminé espumosamente, crujientemente, jugosamente y sabrosamente por el parque con mi familia.
+peso=0.73 | puntaje=0.61 | Conté los compás, los transportadores, los diccionarios y los atlas mientras jugaba en el patio.
+peso=0.84 | puntaje=0.52 | Quiero dibujar otra vez las hechiceritas, las chamanitas, las profetisitas y las santitas con lápices de colores.
+peso=0.79 | puntaje=0.67 | Nosotros horneamos, mezclamos, cortamos y pegamos juntos en la escuela.
+peso=0.75 | puntaje=0.63 | En mi historia aparecen los elefantitos, los leoncitos, los tigritos y los hipopótamitos cantando bajito.
+peso=0.82 | puntaje=0.66 | En mi historia aparecen los autobusitos, los trencitos, los tranvíitos y los taxiitos cantando bajito.
+peso=0.66 | puntaje=0.58 | Hoy caminé lealmente, cariñosamente, tiernamente y seriamente por el parque con mi familia.
+peso=0.83 | puntaje=0.53 | Mi dibujo quedó picante, agrio, insípido y aromático y lo pegué en la pared.
+peso=0.70 | puntaje=0.67 | Cuando era más pequeña, descubría, subía, partía y compartía en el patio de la escuela.
+peso=0.68 | puntaje=0.58 | Ellos doblan, arman, crean e inventan mientras yo los miro desde la ventana.
+peso=0.69 | puntaje=0.59 | Dibujé una tencita, una pirañita, una arapaimita y una águilita con caritas sonrientes y mejillas rosadas.
+peso=0.80 | puntaje=0.52 | Me encantan las telitas, las lanitas, las seditas y las organzitas porque se ven tiernos en el dibujo.
+peso=0.70 | puntaje=0.58 | Puse las escritoritas, las actricecitas, las bailarinitas y las nadadoritas en fila sobre la mesa para contarlos despacio.
+peso=0.87 | puntaje=0.65 | Quiero aprender más sobre los cuervos, los cisnes, los flamencos y los pelícanos cuando vaya a la biblioteca.
+peso=0.65 | puntaje=0.56 | Inventé nombres cariñosos para un estadiito, un gimnasiito, un zoológiquito y un acuariito en mi cuento.
+peso=0.88 | puntaje=0.50 | Hoy caminé pequeñamente, enormemente, diminutamente e inmensamente por el parque con mi familia.
+peso=0.78 | puntaje=0.50 | Mis historias quedaron atrevidas, curiosas, distraídas y atentas y las leí en voz alta.
+peso=0.65 | puntaje=0.62 | Me imagino un valle, un río, un lago y un océano cerquita de mí mientras juego en el patio.
+peso=0.77 | puntaje=0.61 | ¿Tú horneas, mezclas, cortas y pegas cuando estás aburrido en casa?
+peso=0.62 | puntaje=0.57 | Ellos cantan, bailan, saltan y nadan mientras yo los miro desde la ventana.
+peso=0.83 | puntaje=0.55 | Me encantan los supermercaditos, los almacencitos, los tallercitos y los hospitalitos porque se ven tiernos en el dibujo.
+peso=0.73 | puntaje=0.60 | Hoy caminé doblemente, triplemente, múltiplemente y escasamente por el parque con mi familia.
+peso=0.83 | puntaje=0.64 | En mi historia aparecen los compasitos, los transportadorcitos, los diccionariitos y los atlasitos cantando bajito.
+peso=0.81 | puntaje=0.56 | En mi historia aparecen las merluzitas, las lubinitas, las doraditas y las corvinitas cantando bajito.
+peso=0.79 | puntaje=0.66 | Quiero dibujar otra vez los hilitos, los botoncitos, los bolsillitos y los cinturoncitos con lápices de colores.
+peso=0.57 | puntaje=0.63 | Inventé nombres cariñosos para una licrita, una madrita, una abuelita y una hermanita en mi cuento.
+peso=0.70 | puntaje=0.57 | Mañana agitaré, vibraré, rotaré y voltearé si el día está bonito.
+peso=0.76 | puntaje=0.65 | Quiero ordenar, clasificar, agrupar y separar cuando tenga un ratito libre.
+peso=0.85 | puntaje=0.64 | A veces sueño con los monasterios, los conventos, los cementerios y los molinos y me despierto sonriendo.
+peso=0.86 | puntaje=0.66 | Me imagino un cafeito, un teito, un heladito y un bizcochito jugando cerquita de mí.
+peso=0.72 | puntaje=0.62 | Estoy descansando, levantando, parando y girando sin hacer mucho ruido.
+peso=0.85 | puntaje=0.61 | En mi cuaderno dibujé un cordón, un puño, un dobladillo y un tejido y les puse colores alegres.
+peso=0.57 | puntaje=0.57 | En mi cuaderno dibujé una grulla, una avutarda, una urraca y una carraca y les puse colores alegres.
+peso=0.78 | puntaje=0.50 | En mi cuaderno dibujé un demonio, un ajedrez, un dominó y un bingo y les puse colores alegres.
+peso=0.59 | puntaje=0.65 | Me imagino una ancianita, una señorita, una damita y una amiguita jugando cerquita de mí.
+peso=0.78 | puntaje=0.50 | En mi historia aparecen los armoniitos, los bandoneoncitos, los sintetizadorcitos y los bajitos cantando bajito.
+peso=0.81 | puntaje=0.61 | Hoy caminé popularmente, queridamente, odiadamente y amadamente por el parque con mi familia.
+peso=0.68 | puntaje=0.62 | Me encantan los xilófonitos, los micrófonitos, los cuadernitos y los libritos porque se ven tiernos en el dibujo.
+peso=0.58 | puntaje=0.53 | Mi historia quedó rota, entera, nueva y vieja y quiero contarla otra vez.
+peso=0.78 | puntaje=0.62 | Estoy enfriando, quemando, humeando y explotando sin hacer mucho ruido.
+peso=0.75 | puntaje=0.58 | Me encantan los repollitos, los rábanitos, los betabelitos y los camotitos porque se ven tiernos en el dibujo.
+peso=0.61 | puntaje=0.52 | Me encantan los patitos, los pavitos, los camaleoncitos y los calamarcitos porque se ven tiernos en el dibujo.
+peso=0.86 | puntaje=0.55 | Quiero espumar, brillar, alumbrar e iluminar cuando tenga un ratito libre.
+peso=0.69 | puntaje=0.59 | En mi cuaderno dibujé una chuleta, una costilla, una carne y una mantequilla y les puse colores alegres.
+peso=0.55 | puntaje=0.56 | Quiero aprender más sobre las toronjas, las piñas, las sandías y las papayas cuando vaya a la biblioteca.
+peso=0.62 | puntaje=0.52 | Cuando era más pequeña, saludaba, visitaba, invitaba y ayudaba en el patio de la escuela.
+peso=0.86 | puntaje=0.53 | Me imagino un relámpaguito, un truenito, un rayito y un huracancito jugando cerquita de mí.
+peso=0.65 | puntaje=0.55 | Inventé nombres cariñosos para una castañita, una bellotita, una especiita y una canelita en mi cuento.
+peso=0.81 | puntaje=0.66 | Si pudiera, relataría, nombraría, deletrearía y pronunciaría todo el día sin parar.
+peso=0.76 | puntaje=0.61 | Puse los consultoriitos, los museitos, los teatritos y los cinitos en fila sobre la mesa para contarlos despacio.
+peso=0.75 | puntaje=0.51 | Hoy caminé abundantemente, suficientemente, necesariamente e innecesariamente por el parque con mi familia.
+peso=0.77 | puntaje=0.67 | En el dibujo aparecen los condores, los albatros, los petreles y los frailecillos por todas partes.
+peso=0.84 | puntaje=0.66 | Me gustan los gavilanes, los grillos, los caracoles y los gusanos porque cada uno tiene algo especial.
+peso=0.59 | puntaje=0.63 | El cuento de hoy fue presumidísimo, sencillísimo, complicadísimo y simplísimo y me hizo reír mucho.
+peso=0.88 | puntaje=0.54 | ¿Tú escondes, vendes, coses y tejes cuando estás aburrido en casa?
+peso=0.65 | puntaje=0.68 | Si pudiera elegir, guardaría una cremallera, una manga, una solapa y una costura en mi caja de tesoros.
+peso=0.63 | puntaje=0.53 | Mis dibujos quedaron hermosos, lindos, preciosos y maravillosos y los guardé en mi carpeta.
+peso=0.77 | puntaje=0.56 | Dibujé una campanita, una linternita, una pilita y una bombillita con caritas sonrientes y mejillas rosadas.
+peso=0.76 | puntaje=0.55 | Me imagino una guayaba, una ciruela, una cereza y una frambuesa cerquita de mí mientras juego en el patio.
+peso=0.63 | puntaje=0.61 | Hoy caminé temidamente, respetadamente, admiradamente y bonitamente por el parque con mi familia.
+peso=0.69 | puntaje=0.62 | Mi dibujo quedó temido, respetado, admirado y bonito y lo pegué en la pared.
+peso=0.73 | puntaje=0.54 | Yo lloro, bostezo, estornudo y respiro cuando estoy contenta y tranquila.
+peso=0.62 | puntaje=0.51 | Ayer regresé, quedé, esperé y tardé hasta quedarme cansada.
+peso=0.58 | puntaje=0.63 | Mañana prohibiré, exhibiré, decidiré y coincidiré si el día está bonito.
+peso=0.66 | puntaje=0.50 | Mis dibujos quedaron espesos, líquidos, viscosos y cremosos y los guardé en mi carpeta.
+peso=0.56 | puntaje=0.65 | Me encantan las hijitas, las niñitas, las muchachitas y las adultitas porque se ven tiernos en el dibujo.
+peso=0.76 | puntaje=0.54 | Mis historias quedaron habiles, pacientes, impacientes y amables y las leí en voz alta.
+peso=0.81 | puntaje=0.66 | Quiero esconder, vender, coser y tejer cuando tenga un ratito libre.
+peso=0.57 | puntaje=0.53 | En el dibujo aparecen los zapateros, los sastres, los peluqueros y los barberos por todas partes.
+peso=0.77 | puntaje=0.64 | Dibujé una clíniquita, una comisaríita, una alcaldíita y una embajadita con caritas sonrientes y mejillas rosadas.
+peso=0.64 | puntaje=0.59 | Inventé un cuento con un relámpago, un trueno, un rayo y un huracán, con una aventura sorpresa.
+peso=0.66 | puntaje=0.57 | Mi dibujo quedó sonoro, estridente, melodioso y armonioso y lo pegué en la pared.
+peso=0.83 | puntaje=0.60 | Dibujé un panaderito, un carterito, un granjerito y un jardinerito con caritas sonrientes y mejillas rosadas.
+peso=0.76 | puntaje=0.66 | Quiero dibujar otra vez los armariitos, los roperitos, los cajoncitos y los estantitos con lápices de colores.
+peso=0.85 | puntaje=0.62 | Mañana esconderé, venderé, coseré y tejeré si el día está bonito.
+peso=0.56 | puntaje=0.57 | Hoy vi un tostador, un hervidor, un cazo y un cucharón en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.87 | puntaje=0.59 | Mi historia quedó oscura, clara, sombría y radiante y quiero contarla otra vez.
+peso=0.56 | puntaje=0.62 | Si pudiera, descubriría, subiría, partiría y compartiría todo el día sin parar.
+peso=0.73 | puntaje=0.63 | En el dibujo aparecen las hechiceras, las chamanas, las profetisas y las santas por todas partes.
+peso=0.73 | puntaje=0.55 | Hoy vi una mermelada, una miel, una leche y una crema en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.67 | puntaje=0.52 | Si pudiera, golpearía, palmearía, chasquearía y rechinaría todo el día sin parar.
+peso=0.69 | puntaje=0.59 | Quiero aprender más sobre las cuerdas, las cintas, las agujas y las máquinas cuando vaya a la biblioteca.
+peso=0.59 | puntaje=0.51 | Me gustan los maíces, los trigos, los cereales y los yogures porque cada uno tiene algo especial.
+peso=0.76 | puntaje=0.61 | Nosotros agitamos, vibramos, rotamos y volteamos juntos en la escuela.
+peso=0.81 | puntaje=0.58 | En mi historia aparecen las caderitas, las piernitas, las rodillitas y las pantorrillitas cantando bajito.
+peso=0.58 | puntaje=0.59 | Mi historia quedó barata, cara, gratuita y costosa y quiero contarla otra vez.
+peso=0.65 | puntaje=0.66 | Ellos barren, tosen, temen y deben mientras yo los miro desde la ventana.
+peso=0.62 | puntaje=0.65 | Mis historias quedaron económicas, lujosas, famosas y desconocidas y las leí en voz alta.
+peso=0.76 | puntaje=0.55 | El cuento de hoy fue torcidísimo, huequísimo, solidísimo y vaciísimo y me hizo reír mucho.
+peso=0.75 | puntaje=0.51 | Quiero dibujar otra vez los planetariitos, los observatoriitos, los laboratoriitos y los colegiitos con lápices de colores.
+peso=0.64 | puntaje=0.63 | Me gustan las heladerías, las cafeterías, las pizzerías y las taquerías porque cada uno tiene algo especial.
+peso=0.56 | puntaje=0.60 | Dibujé un gansito, un ibisito, un chorlitito y un charrancito con caritas sonrientes y mejillas rosadas.
+peso=0.85 | puntaje=0.67 | En mi historia aparecen los mecániquitos, los plomeritos, los carpinteritos y los herreritos cantando bajito.
+peso=0.80 | puntaje=0.65 | En mi cuaderno dibujé una perdiz, una codorniz, una pava y una pata y les puse colores alegres.
+peso=0.65 | puntaje=0.56 | Estoy sufriendo, puliendo, sacudiendo y aplaudiendo sin hacer mucho ruido.
+peso=0.64 | puntaje=0.51 | Cuando era más pequeña, tragaba, chupaba, notaba y fabricaba en el patio de la escuela.
+peso=0.58 | puntaje=0.51 | El cuento de hoy fue rotísimo, enterísimo, nuevísimo y viejísimo y me hizo reír mucho.
+peso=0.62 | puntaje=0.56 | Me imagino un monopatín, un triciclo, un barco y un velero cerquita de mí mientras juego en el patio.
+peso=0.67 | puntaje=0.59 | Dibujé una pastita, una lasañita, una hamburguesita y una salchichita con caritas sonrientes y mejillas rosadas.
+peso=0.83 | puntaje=0.57 | Si pudiera, descansaría, levantaría, pararía y giraría todo el día sin parar.
+peso=0.70 | puntaje=0.64 | En mi cuaderno dibujé un mar, un arroyo, un manantial y un glaciar y les puse colores alegres.
+peso=0.70 | puntaje=0.63 | Mis historias quedaron sonoras, estridentes, melodiosas y armoniosas y las leí en voz alta.
+peso=0.87 | puntaje=0.66 | El cuento de hoy fue anchísimo, estrechísimo, larguísimo y cortísimo y me hizo reír mucho.
+peso=0.64 | puntaje=0.65 | Mis dibujos quedaron luminosos, opacos, transparentes y suaves y los guardé en mi carpeta.
+peso=0.60 | puntaje=0.63 | Si pudiera elegir, guardaría un fantasma, un zombi, un brujo y un hechicero en mi caja de tesoros.
+peso=0.77 | puntaje=0.54 | En mi historia aparecen las lavanditas, las azucenitas, las daliitas y las hortensiitas cantando bajito.
+peso=0.87 | puntaje=0.58 | Yo sufro, pulo, sacudo y aplaudo cuando estoy contenta y tranquila.
+peso=0.87 | puntaje=0.59 | Conté los rasos, los encajes, los tules y los padres mientras jugaba en el patio.
+peso=0.79 | puntaje=0.52 | Nosotros lloramos, bostezamos, estornudamos y respiramos juntos en la escuela.
+peso=0.82 | puntaje=0.58 | Mi dibujo quedó popular, querido, odiado y amado y lo pegué en la pared.
+peso=0.62 | puntaje=0.58 | Hoy vi un corazón, un pulmón, un hígado y un riñón en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.77 | puntaje=0.66 | Mañana preguntaré, contestaré, explicaré y narraré si el día está bonito.
+peso=0.80 | puntaje=0.67 | Mis historias quedaron espumosas, crujientes, jugosas y sabrosas y las leí en voz alta.
+peso=0.80 | puntaje=0.57 | Ayer prohibí, exhibí, decidí y coincidí hasta quedarme cansada.
+peso=0.61 | puntaje=0.66 | En mi cuaderno dibujé un carnero, un chivo, un cerdo y un gallo y les puse colores alegres.
+peso=0.69 | puntaje=0.67 | Conté las cucarachas, las pulgas, las garrapatas y las lombrices mientras jugaba en el patio.
+peso=0.77 | puntaje=0.64 | Hoy vi un algodón, un lino, un cuero y un terciopelo en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.74 | puntaje=0.54 | Me encantan las bocitas, las lenguitas, las gargantitas y las barbillitas porque se ven tiernos en el dibujo.
+peso=0.71 | puntaje=0.62 | ¿Tú lloras, bostezas, estornudas y respiras cuando estás aburrido en casa?
+peso=0.59 | puntaje=0.57 | Dibujé un grifito, un pegasito, un minotaurito y un mochuelito con caritas sonrientes y mejillas rosadas.
+peso=0.81 | puntaje=0.54 | Mis dibujos quedaron completos, incompletos, totales y parciales y los guardé en mi carpeta.
+peso=0.55 | puntaje=0.54 | Inventé nombres cariñosos para una fichita, una copita, una medallita y una pruebita en mi cuento.
+peso=0.69 | puntaje=0.55 | En mi cuaderno dibujé una mora, una granada, una aceituna y una oliva y les puse colores alegres.
+peso=0.72 | puntaje=0.55 | Mi historia quedó dormida, hambrienta, sedienta y enferma y quiero contarla otra vez.
+peso=0.69 | puntaje=0.67 | Inventé un cuento con un teclado, un monitor, un altavoz y un auricular, con una aventura sorpresa.
+peso=0.82 | puntaje=0.64 | Quiero aprender más sobre los doctores, los enfermeros, los bomberos y los cocineros cuando vaya a la biblioteca.
+peso=0.70 | puntaje=0.60 | Hoy caminé baratamente, caramente, gratuitamente y costosamente por el parque con mi familia.
+peso=0.81 | puntaje=0.54 | En mi cuaderno dibujé un escáner, un proyector, un banjo y un ukelele y les puse colores alegres.
+peso=0.67 | puntaje=0.52 | Me imagino una anciana, una señora, una dama y una amiga cerquita de mí mientras juego en el patio.
+peso=0.70 | puntaje=0.56 | Me gustan las estatuas, las pirámides, las cúpulas y las bóvedas porque cada uno tiene algo especial.
+peso=0.77 | puntaje=0.57 | Hoy vi una salamandra, una anaconda, una pitón y una tarántula en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.77 | puntaje=0.60 | Mi dibujo quedó superior, inferior, central y lateral y lo pegué en la pared.
+peso=0.74 | puntaje=0.58 | Nosotros cumplimos, suplimos, abrimos y cubrimos juntos en la escuela.
+peso=0.69 | puntaje=0.52 | Si pudiera, descargaría, bajaría, entraría y llegaría todo el día sin parar.
+peso=0.76 | puntaje=0.56 | Me imagino un muñecito, un dadito, un tablerito y un baloncito jugando cerquita de mí.
+peso=0.64 | puntaje=0.66 | Si pudiera elegir, guardaría un globo, un tambor, un piano y un violín en mi caja de tesoros.
+peso=0.69 | puntaje=0.52 | Me encantan los cardigancitos, los impermeablitos, los trajitos y los esmoquincitos porque se ven tiernos en el dibujo.
+peso=0.76 | puntaje=0.57 | Quiero doblar, armar, crear e inventar cuando tenga un ratito libre.
+peso=0.68 | puntaje=0.61 | Mi dibujo quedó alegre, triste, feliz y enojado y lo pegué en la pared.
+peso=0.72 | puntaje=0.66 | En el dibujo aparecen las bañeras, las duchas, las regaderas y las llaves por todas partes.
+peso=0.65 | puntaje=0.65 | Me encantan los lobitos, los zorritos, los ciervitos y los castorcitos porque se ven tiernos en el dibujo.
+peso=0.83 | puntaje=0.55 | Dibujé un tazoncito, un jarrito, un termito y un mantelito con caritas sonrientes y mejillas rosadas.
+peso=0.56 | puntaje=0.53 | Mi historia quedó popular, querida, odiada y amada y quiero contarla otra vez.
+peso=0.73 | puntaje=0.66 | ¿Ayer relataste, nombraste, deletreaste y pronunciaste con tus amigos en el parque?
+peso=0.70 | puntaje=0.54 | Quiero aprender más sobre los diplomas, los certificados, los examenes y los recreos cuando vaya a la biblioteca.
+peso=0.74 | puntaje=0.64 | En mi historia aparecen los piojitos, los ácaritos, los pulgoncitos y los gorgojitos cantando bajito.
+peso=0.86 | puntaje=0.60 | Mis historias quedaron interesantes, increíbles, fantásticas y geniales y las leí en voz alta.
+peso=0.61 | puntaje=0.60 | Me imagino un motorista, un aviador, un pirata y un vikingo cerquita de mí mientras juego en el patio.
+peso=0.72 | puntaje=0.54 | Cuando era más pequeña, ordenaba, clasificaba, agrupaba y separaba en el patio de la escuela.
+peso=0.58 | puntaje=0.66 | Quiero aprender más sobre las pimientas, las mostazas, las mayonesas y las salsas cuando vaya a la biblioteca.
+peso=0.64 | puntaje=0.66 | ¿Ayer dependiste, ofendiste, pretendiste y correspondiste con tus amigos en el parque?
+peso=0.74 | puntaje=0.50 | Ellos resisten, desisten, asisten y existen mientras yo los miro desde la ventana.
+peso=0.85 | puntaje=0.68 | Hoy vi un charango, un oboe, un fagot y un corno en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.61 | puntaje=0.62 | Me encantan los grifitos, los pegasitos, los minotauritos y los mochuelitos porque se ven tiernos en el dibujo.
+peso=0.56 | puntaje=0.66 | Me gustan los demonios, los ajedreces, los dominós y los bingos porque cada uno tiene algo especial.
+peso=0.60 | puntaje=0.61 | Quiero dibujar otra vez las avispitas, las polillitas, las termititas y las mantisitas con lápices de colores.
+peso=0.80 | puntaje=0.61 | Me imagino una tablita, una castañuelita, una sonajita y una clavita jugando cerquita de mí.
+peso=0.84 | puntaje=0.53 | Puse las zampoñitas, las ocarinitas, las dulzainitas y las gaititas en fila sobre la mesa para contarlos despacio.
+peso=0.87 | puntaje=0.62 | Hoy caminé sonoramente, estridentemente, melodiosamente y armoniosamente por el parque con mi familia.
+peso=0.59 | puntaje=0.51 | Me imagino una gaviota, una golondrina, una cigüeña y una garza cerquita de mí mientras juego en el patio.
+peso=0.62 | puntaje=0.52 | Mi dibujo quedó incómodo, amplio, espacioso y ventilado y lo pegué en la pared.
+peso=0.68 | puntaje=0.52 | Quiero aprender más sobre los bananos, los duraznos, los melocotones y los albaricoques cuando vaya a la biblioteca.
+peso=0.65 | puntaje=0.65 | Si pudiera elegir, guardaría un abuelo, un hermano, un tío y un primo en mi caja de tesoros.
+peso=0.78 | puntaje=0.55 | A veces sueño con los búfalos, los bisontes, los alces y los renos y me despierto sonriendo.
+peso=0.59 | puntaje=0.52 | En mi historia aparecen los globitos, los tamborcitos, los pianitos y los violincitos cantando bajito.
+peso=0.65 | puntaje=0.51 | Quiero reparar, arreglar, dañar y estropear cuando tenga un ratito libre.
+peso=0.60 | puntaje=0.68 | Hoy caminé incómodamente, ampliamente, espaciosamente y ventiladamente por el parque con mi familia.
+peso=0.66 | puntaje=0.65 | Cuando era más pequeña, dependía, ofendía, pretendía y correspondía en el patio de la escuela.
+peso=0.57 | puntaje=0.53 | En mi historia aparecen las lágrimitas, las ciudaditas, las callitas y las aveniditas cantando bajito.
+peso=0.57 | puntaje=0.60 | Dibujé una librerita, una pescadorita, una cazadorita y una leñadorita con caritas sonrientes y mejillas rosadas.
+peso=0.84 | puntaje=0.65 | Quiero aprender más sobre las tencas, las pirañas, las arapaimas y las águilas cuando vaya a la biblioteca.
+peso=0.67 | puntaje=0.64 | Nosotros cantamos, bailamos, saltamos y nadamos juntos en la escuela.
+peso=0.68 | puntaje=0.59 | Mi dibujo quedó leal, cariñoso, tierno y serio y lo pegué en la pared.
+peso=0.64 | puntaje=0.56 | Ayer retrocedí, accedí, excedí y sucedí hasta quedarme cansada.
+peso=0.76 | puntaje=0.57 | Me encantan los motoristitos, los aviadorcitos, los piratitos y los vikingitos porque se ven tiernos en el dibujo.
+peso=0.62 | puntaje=0.56 | Si pudiera elegir, guardaría un tendón, un cartílago, un cráneo y un esqueleto en mi caja de tesoros.
+peso=0.56 | puntaje=0.57 | Puse los teléfonitos, los televisorcitos, los ordenadorcitos y los computadorcitos en fila sobre la mesa para contarlos despacio.
+peso=0.85 | puntaje=0.60 | Si pudiera, cuidaría, alimentaría, bañaría y peinaría todo el día sin parar.
+peso=0.64 | puntaje=0.59 | Ellos prohiben, exhiben, deciden y coinciden mientras yo los miro desde la ventana.
+peso=0.73 | puntaje=0.53 | Mañana imaginaré, miraré, observaré y escucharé si el día está bonito.
+peso=0.73 | puntaje=0.55 | Hoy caminé fragantemente, apestosamente, ruidosamente y silenciosamente por el parque con mi familia.
+peso=0.59 | puntaje=0.54 | Inventé un cuento con una pasta, una lasaña, una hamburguesa y una salchicha, con una aventura sorpresa.
+peso=0.66 | puntaje=0.63 | ¿Tú descansas, levantas, paras y giras cuando estás aburrido en casa?
+peso=0.57 | puntaje=0.59 | Puse las motocicletitas, las bicicletitas, las sandaliitas y las zapatillitas en fila sobre la mesa para contarlos despacio.
+peso=0.74 | puntaje=0.65 | En el dibujo aparecen los luchadores, los gimnastas, los atletas y los futbolistas por todas partes.
+peso=0.60 | puntaje=0.64 | Mis historias quedaron distintas, semejantes, opuestas y contrarias y las leí en voz alta.
+peso=0.66 | puntaje=0.52 | Hoy caminé verdaderamente, realmente, imaginariamente y mágicamente por el parque con mi familia.
+peso=0.77 | puntaje=0.63 | Nosotros empujamos, tiramos, arrastramos y cargamos juntos en la escuela.
+peso=0.88 | puntaje=0.55 | ¿Tú rompes, vives, escribes y describes cuando estás aburrido en casa?
+peso=0.78 | puntaje=0.67 | Cuando era más pequeña, descargaba, bajaba, entraba y llegaba en el patio de la escuela.
+peso=0.73 | puntaje=0.62 | Me imagino una librera, una pescadora, una cazadora y una leñadora cerquita de mí mientras juego en el patio.
+peso=0.59 | puntaje=0.55 | El cuento de hoy fue pequenísimo, enormísimo, diminutísimo e inmensísimo y me hizo reír mucho.
+peso=0.68 | puntaje=0.53 | Estoy recortando, grapando, perforando y pesando sin hacer mucho ruido.
+peso=0.59 | puntaje=0.57 | Conté las cataratas, las fuentes, las cuevas y las grutas mientras jugaba en el patio.
+peso=0.76 | puntaje=0.59 | Me imagino una ballenita, una langostita, una truchita y una sardinita jugando cerquita de mí.
+peso=0.72 | puntaje=0.59 | El cuento de hoy fue abundantísimo, suficientísimo, necesariísimo e innecesariísimo y me hizo reír mucho.
+peso=0.80 | puntaje=0.63 | Quiero dibujar otra vez los dragoncitos, los unicorniitos, los centauritos y los faunitos con lápices de colores.
+peso=0.66 | puntaje=0.52 | Mañana viajaré, exploraré, buscaré y señalaré si el día está bonito.
+peso=0.60 | puntaje=0.56 | Quiero caminar, dibujar, pintar y cocinar cuando tenga un ratito libre.
+peso=0.69 | puntaje=0.63 | Quiero aprender más sobre los muelles, los puentes, los senderos y los caminos cuando vaya a la biblioteca.
+peso=0.58 | puntaje=0.54 | A veces sueño con los pirarucúes, los quesos, los huevos y los arroces y me despierto sonriendo.
+peso=0.80 | puntaje=0.65 | Me imagino un campo, un prado, un huerto y un invernadero cerquita de mí mientras juego en el patio.
+peso=0.64 | puntaje=0.60 | Me encantan las espinacitas, las acelgitas, las calabazitas y las berenjenitas porque se ven tiernos en el dibujo.
+peso=0.73 | puntaje=0.55 | Me imagino una lavadora, una secadora, una plancha y una aspiradora cerquita de mí mientras juego en el patio.
+peso=0.71 | puntaje=0.51 | Si pudiera, deslizaría, patinaría, escalaría y treparía todo el día sin parar.
+peso=0.86 | puntaje=0.54 | Mañana achicaré, alargaré, acortaré y ensancharé si el día está bonito.
+peso=0.85 | puntaje=0.66 | Si pudiera elegir, guardaría un muelle, un puente, un sendero y un camino en mi caja de tesoros.
+peso=0.69 | puntaje=0.53 | Mis historias quedaron responsables, activas, enérgicas y despiertas y las leí en voz alta.
+peso=0.64 | puntaje=0.67 | Guardé un doctorcito, un enfermerito, un bomberito y un cocinerito en una cajita de cartón con una cinta azul.
+peso=0.57 | puntaje=0.55 | Mis dibujos quedaron oscuros, claros, sombríos y radiantes y los guardé en mi carpeta.
+peso=0.64 | puntaje=0.56 | A veces sueño con los valles, los ríos, los lagos y los océanos y me despierto sonriendo.
+peso=0.87 | puntaje=0.58 | Mañana ordenaré, clasificaré, agruparé y separaré si el día está bonito.
+peso=0.85 | puntaje=0.62 | Mañana lloraré, bostezaré, estornudaré y respiraré si el día está bonito.
+peso=0.55 | puntaje=0.56 | Ayer barrí, tosí, temí y debí hasta quedarme cansada.
+peso=0.66 | puntaje=0.53 | En el dibujo aparecen las escuelas, las universidades, las academias y las guarderías por todas partes.
+peso=0.63 | puntaje=0.54 | En mi historia aparecen las herramientitas, las tuercitas, las arandelitas y las bisagritas cantando bajito.
+peso=0.84 | puntaje=0.60 | Mi historia quedó agresiva, gentil, brusca y delicada y quiero contarla otra vez.
+peso=0.70 | puntaje=0.55 | Quiero aprender más sobre los fantasmas, los zombis, los brujos y los hechiceros cuando vaya a la biblioteca.
+peso=0.76 | puntaje=0.56 | El cuento de hoy fue empapadísimo, calientísimo, tibiísimo y ardientísimo y me hizo reír mucho.
+peso=0.56 | puntaje=0.53 | Puse los tendoncitos, los cartílagitos, los cráneitos y los esqueletitos en fila sobre la mesa para contarlos despacio.
+peso=0.82 | puntaje=0.62 | Mañana regresaré, quedaré, esperaré y tardaré si el día está bonito.
+peso=0.78 | puntaje=0.58 | Inventé nombres cariñosos para una cornamusita, una tubita, una trompita y una cornetita en mi cuento.
+peso=0.75 | puntaje=0.50 | A veces sueño con las sombrillas, las gorras, las bufandas y las chaquetas y me despierto sonriendo.
+peso=0.76 | puntaje=0.65 | Cuando era más pequeña, prohibía, exhibía, decidía y coincidía en el patio de la escuela.
+peso=0.75 | puntaje=0.59 | Dibujé un motoristito, un aviadorcito, un piratito y un vikingito con caritas sonrientes y mejillas rosadas.
+peso=0.78 | puntaje=0.64 | Cuando era más pequeña, croaba, corría, comía y bebía en el patio de la escuela.
+peso=0.69 | puntaje=0.52 | En mi cuaderno dibujé una raya, una mantarraya, una anguila y una morena y les puse colores alegres.
+peso=0.76 | puntaje=0.62 | Guardé un escorpioncito, un murciélaguito, un camellito y un cangurito en una cajita de cartón con una cinta azul.
+peso=0.86 | puntaje=0.50 | El cuento de hoy fue antiguísimo, modernísimo, recientísimo y eternísimo y me hizo reír mucho.
+peso=0.74 | puntaje=0.66 | ¿Ayer ardiste, cediste, concediste y procediste con tus amigos en el parque?
+peso=0.56 | puntaje=0.62 | Guardé una plazita, una esquinita, una acerita y una veredita en una cajita de cartón con una cinta azul.
+peso=0.76 | puntaje=0.65 | Dibujé un caballito, un burrito, un conejito y un ratoncito con caritas sonrientes y mejillas rosadas.
+peso=0.73 | puntaje=0.62 | El cuento de hoy fue sonadorísimo, práctiquísimo, teóriquísimo y observadorísimo y me hizo reír mucho.
+peso=0.81 | puntaje=0.54 | Quiero dibujar otra vez los marmolitos, los granititos, los basaltitos y los carboncitos con lápices de colores.
+peso=0.55 | puntaje=0.63 | Nosotros ardemos, cedemos, concedemos y procedemos juntos en la escuela.
+peso=0.60 | puntaje=0.52 | Estoy reparando, arreglando, dañando y estropeando sin hacer mucho ruido.
+peso=0.59 | puntaje=0.66 | Mañana croaré, correré, comeré y beberé si el día está bonito.
+peso=0.84 | puntaje=0.59 | Mi dibujo quedó indeciso, optimista, pesimista y realista y lo pegué en la pared.
+peso=0.79 | puntaje=0.55 | Me imagino una conductorita, una mecániquita, una plomerita y una carpinterita jugando cerquita de mí.
+peso=0.59 | puntaje=0.61 | Quiero dibujar otra vez los arbustitos, los troncitos, los tallitos y los pétalitos con lápices de colores.
+peso=0.64 | puntaje=0.51 | Quiero dibujar otra vez los parchisitos, los naipitos, los peoncitos y los alfilitos con lápices de colores.
+peso=0.79 | puntaje=0.50 | Hoy vi un anciano, un señor, un caballero y un amigo en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.77 | puntaje=0.53 | En mi cuaderno dibujé un librero, un espejo, un cuadro y un reloj y les puse colores alegres.
+peso=0.64 | puntaje=0.56 | Yo salpico, goteo, chorreo y burbujeo cuando estoy contenta y tranquila.
+peso=0.80 | puntaje=0.62 | Mi historia quedó pegajosa, resbaladiza, seca y húmeda y quiero contarla otra vez.
+peso=0.58 | puntaje=0.56 | Si pudiera, estrecharía, llenaría, vaciaría y derramaría todo el día sin parar.
+peso=0.73 | puntaje=0.67 | Dibujé un vencejito, un abejarucito, un cuclillito y un escarabajito con caritas sonrientes y mejillas rosadas.
+peso=0.69 | puntaje=0.65 | Nosotros enfriamos, quemamos, humeamos y explotamos juntos en la escuela.
+peso=0.82 | puntaje=0.64 | Hoy caminé ásperamente, rugosamente, lisamente y blandamente por el parque con mi familia.
+peso=0.63 | puntaje=0.53 | Mañana balaré, graznaré, piaré y gorjearé si el día está bonito.
+peso=0.81 | puntaje=0.54 | En mi historia aparecen los soldaditos, los capitancitos, los astronautitos y los exploradorcitos cantando bajito.
+peso=0.71 | puntaje=0.58 | Si pudiera, hablaría, gritaría, susurraría y murmuraría todo el día sin parar.
+peso=0.75 | puntaje=0.67 | Me encantan las carpetitas, las libretitas, las hojitas y las tarjetitas porque se ven tiernos en el dibujo.
+peso=0.62 | puntaje=0.51 | Ellos salpican, gotean, chorrean y burbujean mientras yo los miro desde la ventana.
+peso=0.81 | puntaje=0.54 | Si pudiera elegir, guardaría una meseta, una llanura, una pradera y una sabana en mi caja de tesoros.
+peso=0.73 | puntaje=0.55 | Estoy hablando, gritando, susurrando y murmurando sin hacer mucho ruido.
+peso=0.83 | puntaje=0.61 | Mi historia quedó hábil, paciente, impaciente y amable y quiero contarla otra vez.
+peso=0.82 | puntaje=0.56 | Conté los mejillones, los corderos, los terneros y los potros mientras jugaba en el patio.
+peso=0.62 | puntaje=0.62 | Estoy chirriando, ladrando, maullando y relinchando sin hacer mucho ruido.
+peso=0.61 | puntaje=0.51 | ¿Ayer calculaste, sumaste, restaste y multiplicaste con tus amigos en el parque?
+peso=0.88 | puntaje=0.65 | Me imagino un grifo, un pegaso, un minotauro y un mochuelo cerquita de mí mientras juego en el patio.
+peso=0.58 | puntaje=0.57 | ¿Ayer mejoraste, empeoraste, cambiaste y transformaste con tus amigos en el parque?
+peso=0.58 | puntaje=0.51 | Mis dibujos quedaron puntiagudos, planos, curvos y rectos y los guardé en mi carpeta.
+peso=0.75 | puntaje=0.64 | Cuando era más pequeña, enfriaba, quemaba, humeaba y explotaba en el patio de la escuela.
+peso=0.87 | puntaje=0.66 | Inventé un cuento con una horquilla, una peineta, una regla y una goma, con una aventura sorpresa.
+peso=0.68 | puntaje=0.51 | Hoy vi un aluminio, un plomo, un estaño y un ojo en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.77 | puntaje=0.59 | Puse las penínsulitas, las islitas, las lagunitas y las cascaditas en fila sobre la mesa para contarlos despacio.
+peso=0.59 | puntaje=0.54 | Quiero aprender más sobre las azoteas, las chimeneas, las estufas y las neveras cuando vaya a la biblioteca.
+peso=0.60 | puntaje=0.67 | ¿Ayer escondiste, vendiste, cosiste y tejiste con tus amigos en el parque?
+peso=0.66 | puntaje=0.68 | Mis dibujos quedaron imposibles, probables, ciertos y falsos y los guardé en mi carpeta.
+peso=0.74 | puntaje=0.63 | En mi historia aparecen los uniformitos, los disfracecitos, los collarcitos y los anillitos cantando bajito.
+peso=0.81 | puntaje=0.54 | Hoy caminé temporalmente, permanentemente, fugazmente y duraderamente por el parque con mi familia.
+peso=0.83 | puntaje=0.67 | Hoy caminé distintamente, semejantemente, opuestamente y contrariamente por el parque con mi familia.
+peso=0.58 | puntaje=0.56 | Mis historias quedaron leales, cariñosas, tiernas y serias y las leí en voz alta.
+peso=0.64 | puntaje=0.61 | Dibujé un juececito, un alcaldito, un presidentito y un reyito con caritas sonrientes y mejillas rosadas.
+peso=0.71 | puntaje=0.68 | Me gustan los yates, los submarinos, los aviones y los helicópteros porque cada uno tiene algo especial.
+peso=0.76 | puntaje=0.63 | En mi cuaderno dibujé un bombo, un timbal, un platillo y un címbalo y les puse colores alegres.
+peso=0.70 | puntaje=0.61 | Dibujé una tormentita, una brisita, una nieblita y una neblinita con caritas sonrientes y mejillas rosadas.
+peso=0.74 | puntaje=0.64 | Mañana descubriré, subiré, partiré y compartiré si el día está bonito.
+peso=0.72 | puntaje=0.56 | En el dibujo aparecen los cangrejos, los camarones, los salmones y los atunes por todas partes.
+peso=0.64 | puntaje=0.56 | En el dibujo aparecen los algodones, los linos, los cueros y los terciopelos por todas partes.
+peso=0.64 | puntaje=0.60 | Mañana tocaré, acariciaré, abrazaré y besaré si el día está bonito.
+peso=0.88 | puntaje=0.68 | Me gustan las camisetas, las camisas, las blusas y las faldas porque cada uno tiene algo especial.
+peso=0.64 | puntaje=0.57 | Dibujé una carpetita, una libretita, una hojita y una tarjetita con caritas sonrientes y mejillas rosadas.
+peso=0.74 | puntaje=0.56 | Me imagino una perrita, una leonita, una tigresita y una osita jugando cerquita de mí.
+peso=0.57 | puntaje=0.54 | Me encantan las estepitas, las costitas, las playitas y las bahíitas porque se ven tiernos en el dibujo.
+peso=0.84 | puntaje=0.58 | Estoy horneando, mezclando, cortando y pegando sin hacer mucho ruido.
+peso=0.57 | puntaje=0.61 | Mañana cumpliré, supliré, abriré y cubriré si el día está bonito.
+peso=0.63 | puntaje=0.66 | Cuando era más pequeña, chirriaba, ladraba, maullaba y relinchaba en el patio de la escuela.
+peso=0.79 | puntaje=0.50 | En mi cuaderno dibujé un hurón, un visón, un antílope y un tapir y les puse colores alegres.
+peso=0.65 | puntaje=0.52 | Guardé una toronjita, una piñita, una sandíita y una papayita en una cajita de cartón con una cinta azul.
+peso=0.65 | puntaje=0.64 | Conté los autobús, los trenes, los tranvías y los taxis mientras jugaba en el patio.
+peso=0.82 | puntaje=0.66 | Me gustan los vaqueros, los jinetes, los toreros y los boxeadores porque cada uno tiene algo especial.
+peso=0.70 | puntaje=0.60 | Quiero dibujar otra vez las limonaditas, las horchatitas, las malteaditas y las almendritas con lápices de colores.
+peso=0.74 | puntaje=0.55 | Me imagino un luchadorcito, un gimnastito, un atletito y un futbolistito jugando cerquita de mí.
+peso=0.86 | puntaje=0.53 | Dibujé un hombrito, un brazito, un codito y un dedito con caritas sonrientes y mejillas rosadas.
+peso=0.81 | puntaje=0.59 | Hoy vi un iceberg, un desierto, un cañón y un acantilado en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.57 | puntaje=0.64 | Mis historias quedaron luminosas, opacas, transparentes y suaves y las leí en voz alta.
+peso=0.74 | puntaje=0.52 | Si pudiera, estallaría, zumbaría, silbaría y tararearía todo el día sin parar.
+peso=0.88 | puntaje=0.65 | En el dibujo aparecen las lechuzas, las palomas, las abejas y las arañas por todas partes.
+peso=0.76 | puntaje=0.52 | Quiero arder, ceder, conceder y proceder cuando tenga un ratito libre.
+peso=0.84 | puntaje=0.51 | ¿Ayer chirriaste, ladraste, maullaste y relinchaste con tus amigos en el parque?
+peso=0.87 | puntaje=0.64 | Me encantan los caballitos, los burritos, los conejitos y los ratoncitos porque se ven tiernos en el dibujo.
+peso=0.81 | puntaje=0.66 | Inventé nombres cariñosos para una caderita, una piernita, una rodillita y una pantorrillita en mi cuento.
+peso=0.76 | puntaje=0.57 | Conté las burbujas, las ramas, las raíces y las cortezas mientras jugaba en el patio.
+peso=0.69 | puntaje=0.57 | Quiero agitar, vibrar, rotar y voltear cuando tenga un ratito libre.
+peso=0.72 | puntaje=0.62 | A veces sueño con las nécoras, las holoturias, las gorgonias y las aguavivas y me despierto sonriendo.
+peso=0.76 | puntaje=0.59 | Si pudiera elegir, guardaría una concertina, una melódica, una marimba y una celesta en mi caja de tesoros.
+peso=0.80 | puntaje=0.50 | ¿Ayer barriste, tosiste, temiste y debiste con tus amigos en el parque?
+peso=0.85 | puntaje=0.54 | Puse las estacioncitas, las paraditas, las farmaciitas y las panaderíitas en fila sobre la mesa para contarlos despacio.
+peso=0.65 | puntaje=0.63 | Me imagino un príncipe, un marinero, un piloto y un conductor cerquita de mí mientras juego en el patio.
+peso=0.71 | puntaje=0.56 | Me imagino un locutorcito, un presentadorcito, un detectivito y un guardiancito jugando cerquita de mí.
+peso=0.58 | puntaje=0.63 | Me encantan los libreritos, los espejitos, los cuadritos y los relojitos porque se ven tiernos en el dibujo.
+peso=0.71 | puntaje=0.56 | Me gustan las espinacas, las acelgas, las calabazas y las berenjenas porque cada uno tiene algo especial.
+peso=0.68 | puntaje=0.60 | Me imagino un pulgarcito, un pechito, un estómaguito y un ombliguito jugando cerquita de mí.
+peso=0.87 | puntaje=0.61 | Puse las bañeritas, las duchitas, las regaderitas y las llavitas en fila sobre la mesa para contarlos despacio.
+peso=0.66 | puntaje=0.52 | Quiero aprender más sobre los abuelos, los hermanos, los tíos y los primos cuando vaya a la biblioteca.
+peso=0.64 | puntaje=0.53 | Mis dibujos quedaron soleados, nublados, lluviosos y ventosos y los guardé en mi carpeta.
+peso=0.61 | puntaje=0.63 | Inventé nombres cariñosos para un héroito, un geniito, un duendito y un elfito en mi cuento.
+peso=0.68 | puntaje=0.56 | Quiero dibujar otra vez los enanitos, los gigantitos, los ogritos y los vampiritos con lápices de colores.
+peso=0.60 | puntaje=0.63 | Quiero enfriar, quemar, humear y explotar cuando tenga un ratito libre.
+peso=0.85 | puntaje=0.63 | Ayer enfrié, quemé, humeé y exploté hasta quedarme cansada.
+peso=0.64 | puntaje=0.58 | A veces sueño con las lavadoras, las secadoras, las planchas y las aspiradoras y me despierto sonriendo.
+peso=0.59 | puntaje=0.55 | El cuento de hoy fue creativísimo, imaginativísimo, ingeniosísimo y torpísimo y me hizo reír mucho.
+peso=0.59 | puntaje=0.59 | Hoy vi una remolacha, una yuca, una batata y una manzana en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.77 | puntaje=0.59 | Mis dibujos quedaron pequeños, enormes, diminutos e inmensos y los guardé en mi carpeta.
+peso=0.80 | puntaje=0.65 | ¿Ayer croaste, corriste, comiste y bebiste con tus amigos en el parque?
+peso=0.81 | puntaje=0.58 | Quiero depender, ofender, pretender y corresponder cuando tenga un ratito libre.
+peso=0.76 | puntaje=0.61 | Dibujé una estepita, una costita, una playita y una bahíita con caritas sonrientes y mejillas rosadas.
+peso=0.78 | puntaje=0.64 | En mi historia aparecen las cataratitas, las fuentitas, las cuevitas y las grutitas cantando bajito.
+peso=0.83 | puntaje=0.58 | Hoy caminé antiguamente, modernamente, recientemente y eternamente por el parque con mi familia.
+peso=0.81 | puntaje=0.58 | Dibujé un monumentito, un palaciito, un templito y un santuariito con caritas sonrientes y mejillas rosadas.
+peso=0.83 | puntaje=0.58 | Mis dibujos quedaron frescos, templados, brillantes y metálicos y los guardé en mi carpeta.
+peso=0.83 | puntaje=0.52 | Hoy vi un cangrejo, un camarón, un salmón y un atún en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.86 | puntaje=0.51 | ¿Ayer crujiste y batiste con tus amigos en el parque?
+peso=0.58 | puntaje=0.55 | Guardé un icebergito, un desiertito, un canoncito y un acantiladito en una cajita de cartón con una cinta azul.
+peso=0.64 | puntaje=0.58 | Me gustan los cordones, los puños, los dobladillos y los tejidos porque cada uno tiene algo especial.
+peso=0.63 | puntaje=0.53 | Guardé una escultorita, una artesanita, una joyerita y una relojerita en una cajita de cartón con una cinta azul.
+peso=0.72 | puntaje=0.63 | Nosotros hablamos, gritamos, susurramos y murmuramos juntos en la escuela.
+peso=0.66 | puntaje=0.51 | Guardé un sobrinito, un nietito, un hijito y un bebeito en una cajita de cartón con una cinta azul.
+peso=0.57 | puntaje=0.50 | En mi historia aparecen los héroitos, los geniitos, los duenditos y los elfitos cantando bajito.
+peso=0.87 | puntaje=0.63 | Nosotros metemos, prometemos, cometemos y sorprendemos juntos en la escuela.
+peso=0.63 | puntaje=0.66 | Hoy vi un zapatero, un sastre, un peluquero y un barbero en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.55 | puntaje=0.67 | Mis historias quedaron confundidas, seguras, inseguras y decididas y las leí en voz alta.
+peso=0.56 | puntaje=0.54 | En mi cuaderno dibujé una gelatina, una natilla, una compota y una bebida y les puse colores alegres.
+peso=0.57 | puntaje=0.64 | Ellos empujan, tiran, arrastran y cargan mientras yo los miro desde la ventana.
+peso=0.62 | puntaje=0.57 | Si pudiera, croaría, correría, comería y bebería todo el día sin parar.
+peso=0.67 | puntaje=0.61 | Me imagino una mano, una muñeca, una palma y una uña cerquita de mí mientras juego en el patio.
+peso=0.82 | puntaje=0.61 | Me encantan los niñitos, los muchachitos, los jovencitos y los adultitos porque se ven tiernos en el dibujo.
+peso=0.59 | puntaje=0.51 | Inventé nombres cariñosos para una aduanita, una prisioncita, una carcelita y una fábriquita en mi cuento.
+peso=0.77 | puntaje=0.58 | Si pudiera elegir, guardaría un banano, un durazno, un melocotón y un albaricoque en mi caja de tesoros.
+peso=0.71 | puntaje=0.52 | Estoy llorando, bostezando, estornudando y respirando sin hacer mucho ruido.
+peso=0.63 | puntaje=0.66 | Ellos golpean, palmean, chasquean y rechinan mientras yo los miro desde la ventana.
+peso=0.87 | puntaje=0.56 | Si pudiera elegir, guardaría un mapa, un pincel, un lienzo y un caballete en mi caja de tesoros.
+peso=0.69 | puntaje=0.66 | Guardé un rinocerontito, un monito, un gorilito y un osito en una cajita de cartón con una cinta azul.
+peso=0.81 | puntaje=0.56 | ¿Tú hilas, atas, desatas y amarras cuando estás aburrido en casa?
+peso=0.78 | puntaje=0.55 | Me encantan los hielitos, los copitos, los loditos y los barritos porque se ven tiernos en el dibujo.
+peso=0.59 | puntaje=0.66 | Quiero viajar, explorar, buscar y señalar cuando tenga un ratito libre.
+peso=0.67 | puntaje=0.67 | Si pudiera, lavaría, secaría, limpiaría y plancharía todo el día sin parar.
+peso=0.84 | puntaje=0.60 | Quiero dibujar otra vez los saxofoncitos, los clarinetitos, los tromboncitos y los acordeoncitos con lápices de colores.
+peso=0.85 | puntaje=0.58 | Me imagino un hornito, un refrigeradorcito, un congeladorcito y un microondasito jugando cerquita de mí.
+peso=0.72 | puntaje=0.53 | Estoy rompiendo, viviendo, escribiendo y describiendo sin hacer mucho ruido.
+peso=0.55 | puntaje=0.58 | Dibujé un bombito, un timbalito, un platillito y un címbalito con caritas sonrientes y mejillas rosadas.
+peso=0.60 | puntaje=0.57 | Mis historias quedaron picantes, agrias, insípidas y aromáticas y las leí en voz alta.
+peso=0.71 | puntaje=0.56 | Guardé una vainillita, una mentita, una albahacita y una salita en una cajita de cartón con una cinta azul.
+peso=0.80 | puntaje=0.64 | Guardé un congriito, un bacalaito, un lenguadito y un rodaballito en una cajita de cartón con una cinta azul.
+peso=0.71 | puntaje=0.60 | Mis historias quedaron preocupadas, asustadas, cobardes y tímidas y las leí en voz alta.
+peso=0.88 | puntaje=0.59 | Mañana caminaré, dibujaré, pintaré y cocinaré si el día está bonito.
+peso=0.70 | puntaje=0.63 | Me imagino un minero, un obrero, un campesino y un pastor cerquita de mí mientras juego en el patio.
+peso=0.56 | puntaje=0.55 | Si pudiera elegir, guardaría un frac, un kimono, un sari y un turbante en mi caja de tesoros.
+peso=0.62 | puntaje=0.59 | Ayer leí, aprendí, comprendí y respondí hasta quedarme cansada.
+peso=0.56 | puntaje=0.64 | Quiero aprender más sobre los armonios, los bandoneones, los sintetizadores y los bajos cuando vaya a la biblioteca.
+peso=0.80 | puntaje=0.58 | Guardé un pirarucuito, un quesito, un huevito y un arrocecito en una cajita de cartón con una cinta azul.
+peso=0.85 | puntaje=0.59 | Mañana juntaré, asaré, saborearé y masticaré si el día está bonito.
+peso=0.68 | puntaje=0.52 | Me imagino un mandril, un lémur, un suricato y un tejón cerquita de mí mientras juego en el patio.
+peso=0.68 | puntaje=0.56 | Guardé una palita, una manguerita, una macetita y una semillita en una cajita de cartón con una cinta azul.
+peso=0.79 | puntaje=0.65 | Mis historias quedaron baratas, caras, gratuitas y costosas y las leí en voz alta.
+peso=0.59 | puntaje=0.59 | Si pudiera, cumpliría, supliría, abriría y cubriría todo el día sin parar.
+peso=0.73 | puntaje=0.57 | Dibujé una presidentita, una reinita, una princesita y una marinerita con caritas sonrientes y mejillas rosadas.
+peso=0.70 | puntaje=0.67 | Mi dibujo quedó lleno, profundo, cercano y lejano y lo pegué en la pared.
+peso=0.68 | puntaje=0.57 | Puse los hamstercitos, los sapitos, los lagartitos y los cocodrilitos en fila sobre la mesa para contarlos despacio.
+peso=0.74 | puntaje=0.66 | Inventé un cuento con un arbusto, un tronco, un tallo y un pétalo, con una aventura sorpresa.
+peso=0.75 | puntaje=0.68 | Inventé nombres cariñosos para un jilguerito, un verderoncito, un pinzoncito y un estorninito en mi cuento.
+peso=0.67 | puntaje=0.64 | Me imagino una carta, una foto, una fotografía y una pintura cerquita de mí mientras juego en el patio.
+peso=0.82 | puntaje=0.66 | Puse las oficinitas, las bibliotecitas, las despensitas y las terrazitas en fila sobre la mesa para contarlos despacio.
+peso=0.88 | puntaje=0.60 | Mis historias quedaron limpias, sucias, pulidas y oxidadas y las leí en voz alta.
+peso=0.64 | puntaje=0.60 | Me encantan los focitos, los bombillitos, los ventiladorcitos y los calefactorcitos porque se ven tiernos en el dibujo.
+peso=0.76 | puntaje=0.52 | Ellos saludan, visitan, invitan y ayudan mientras yo los miro desde la ventana.
+peso=0.78 | puntaje=0.63 | Dibujé una peluqueríita, una barberíita, una lavanderíita y una tintoreríita con caritas sonrientes y mejillas rosadas.
+peso=0.64 | puntaje=0.55 | Mis dibujos quedaron agresivos, gentiles, bruscos y delicados y los guardé en mi carpeta.
+peso=0.78 | puntaje=0.50 | A veces sueño con las avispas, las polillas, las termitas y las mantis y me despierto sonriendo.
+peso=0.85 | puntaje=0.63 | Estoy leyendo, aprendiendo, comprendiendo y respondiendo sin hacer mucho ruido.
+peso=0.72 | puntaje=0.60 | A veces sueño con las sábanas, las colchas, las cortinas y las alfombras y me despierto sonriendo.
+peso=0.66 | puntaje=0.65 | Cuando era más pequeña, escondía, vendía, cosía y tejía en el patio de la escuela.
+peso=0.63 | puntaje=0.62 | Inventé nombres cariñosos para un demoniito, un ajedrececito, un dominoito y un bingito en mi cuento.
+peso=0.55 | puntaje=0.51 | Ayer enseñé, practiqué, repasé y memoricé hasta quedarme cansada.
+peso=0.85 | puntaje=0.50 | Mañana descargaré, bajaré, entraré y llegaré si el día está bonito.
+peso=0.58 | puntaje=0.64 | Hoy caminé luminosamente, opacamente, transparentemente y suavemente por el parque con mi familia.
+peso=0.73 | puntaje=0.53 | Nosotros viajamos, exploramos, buscamos y señalamos juntos en la escuela.
+peso=0.84 | puntaje=0.52 | Puse los hotelitos, los hostalitos, los aeropuertitos y los metritos en fila sobre la mesa para contarlos despacio.
+peso=0.70 | puntaje=0.62 | Hoy caminé orgullosamente, sinceramente, mentirosamente y honestamente por el parque con mi familia.
+peso=0.82 | puntaje=0.62 | Conté los teclados, los monitores, los altavoces y los auriculares mientras jugaba en el patio.
+peso=0.72 | puntaje=0.52 | Nosotros sufrimos, pulimos, sacudimos y aplaudimos juntos en la escuela.
+peso=0.63 | puntaje=0.60 | Me gustan las palas, las mangueras, las macetas y las semillas porque cada uno tiene algo especial.
+peso=0.72 | puntaje=0.55 | A veces sueño con las libreras, las pescadoras, las cazadoras y las leñadoras y me despierto sonriendo.
+peso=0.87 | puntaje=0.64 | Quiero dibujar otra vez las perdicecitas, las codornicecitas, las pavitas y las patitas con lápices de colores.
+peso=0.86 | puntaje=0.54 | Si pudiera, chirriaría, ladraría, maullaría y relincharía todo el día sin parar.
+peso=0.86 | puntaje=0.67 | Si pudiera elegir, guardaría un abejorro, un moscardón, un tábano y un mosquito en mi caja de tesoros.
+peso=0.73 | puntaje=0.67 | Puse los gladiadorcitos, los samuraiitos, los ninjitos y los villanitos en fila sobre la mesa para contarlos despacio.
+peso=0.87 | puntaje=0.67 | Me imagino un monasterio, un convento, un cementerio y un molino cerquita de mí mientras juego en el patio.
+peso=0.63 | puntaje=0.54 | En mi cuaderno dibujé un gavilán, un grillo, un caracol y un gusano y les puse colores alegres.
+peso=0.57 | puntaje=0.66 | El cuento de hoy fue encantadorísimo, agradablísimo, acogedorísimo y comodísimo y me hizo reír mucho.
+peso=0.60 | puntaje=0.59 | En mi historia aparecen los champuitos, los acondicionadorcitos, los perfumitos y los desodorantitos cantando bajito.
+peso=0.56 | puntaje=0.64 | Guardé un minerito, un obrerito, un campesinito y un pastorcito en una cajita de cartón con una cinta azul.
+peso=0.84 | puntaje=0.66 | En mi historia aparecen las licritas, las madritas, las abuelitas y las hermanitas cantando bajito.
+peso=0.64 | puntaje=0.53 | Me encantan las nécoritas, las holoturiitas, las gorgoniitas y las aguavivitas porque se ven tiernos en el dibujo.
+peso=0.78 | puntaje=0.60 | En mi historia aparecen las sábanitas, las colchitas, las cortinitas y las alfombritas cantando bajito.
+peso=0.59 | puntaje=0.61 | Quiero dibujar otra vez las barberitas, las veterinariitas, las farmacéutiquitas y las bibliotecariitas con lápices de colores.
+peso=0.68 | puntaje=0.63 | Estoy prohibiendo, exhibiendo, decidiendo y coincidiendo sin hacer mucho ruido.
+peso=0.79 | puntaje=0.57 | Guardé un cominito, un curryito, un pimentoncito y un vinagrito en una cajita de cartón con una cinta azul.
+peso=0.61 | puntaje=0.51 | En mi historia aparecen las lentejitas, las habichuelitas, las arvejitas y las zanahoriitas cantando bajito.
+peso=0.85 | puntaje=0.50 | Cuando era más pequeña, regresaba, quedaba, esperaba y tardaba en el patio de la escuela.
+peso=0.75 | puntaje=0.62 | El cuento de hoy fue asperísimo, rugosísimo, lisísimo y blandísimo y me hizo reír mucho.
+peso=0.86 | puntaje=0.62 | Quiero calcular, sumar, restar y multiplicar cuando tenga un ratito libre.
+peso=0.88 | puntaje=0.67 | Guardé una abubillita, una sopita, una ensaladita y una pizzita en una cajita de cartón con una cinta azul.
+peso=0.76 | puntaje=0.59 | ¿Ayer agitaste, vibraste, rotaste y volteaste con tus amigos en el parque?
+peso=0.58 | puntaje=0.56 | Me encantan los maletincitos, los monederitos, los bastoncitos y los juguetitos porque se ven tiernos en el dibujo.
+peso=0.57 | puntaje=0.60 | Puse las rositas, las margarititas, las orquídeitas y las violetitas en fila sobre la mesa para contarlos despacio.
+peso=0.68 | puntaje=0.67 | Si pudiera, metería, prometería, cometería y sorprendería todo el día sin parar.
+peso=0.84 | puntaje=0.60 | Mi dibujo quedó cristalino, arenoso, fangoso y polvoriento y lo pegué en la pared.
+peso=0.60 | puntaje=0.59 | Dibujé un intestinito, un huesito, un músculito y un nerviito con caritas sonrientes y mejillas rosadas.
+peso=0.81 | puntaje=0.66 | Conté los cardiganes, los impermeables, los trajes y los esmoquines mientras jugaba en el patio.
+peso=0.63 | puntaje=0.50 | En mi historia aparecen los aluminiitos, los plomitos, los estañitos y los ojitos cantando bajito.
+peso=0.78 | puntaje=0.55 | Guardé un mandrilito, un lemurcito, un suricatito y un tejoncito en una cajita de cartón con una cinta azul.
+peso=0.56 | puntaje=0.55 | Dibujé un koalito, un pandito, un jaguarcito y un pumito con caritas sonrientes y mejillas rosadas.
+peso=0.71 | puntaje=0.53 | En el dibujo aparecen las camelias, las gardenias, las petunias y las begonias por todas partes.
+peso=0.80 | puntaje=0.62 | Guardé un andencito, un callejoncito, un bulevarcito y un paseito en una cajita de cartón con una cinta azul.
+peso=0.73 | puntaje=0.57 | Estoy deslizando, patinando, escalando y trepando sin hacer mucho ruido.
+peso=0.67 | puntaje=0.59 | El cuento de hoy fue furiosísimo, calmadísimo, tranquilísimo y nerviosísimo y me hizo reír mucho.
+peso=0.65 | puntaje=0.63 | Estoy presidiendo, residiendo, insistiendo y persistiendo sin hacer mucho ruido.
+peso=0.64 | puntaje=0.58 | Me encantan las yeguitas, las burritas, las conejitas y las gatitas porque se ven tiernos en el dibujo.
+peso=0.72 | puntaje=0.58 | Inventé nombres cariñosos para una comadrejita, una mofetita, una zarigüeyita y una iguanita en mi cuento.
+peso=0.58 | puntaje=0.64 | Dibujé una pielita, una sangrita, una venita y una arteriita con caritas sonrientes y mejillas rosadas.
+peso=0.64 | puntaje=0.55 | Puse los pingüinitos, los tiburoncitos, los delfincitos y los pulpitos en fila sobre la mesa para contarlos despacio.
+peso=0.81 | puntaje=0.65 | Yo reparto, permito, admito y transmito cuando estoy contenta y tranquila.
+peso=0.76 | puntaje=0.65 | En mi historia aparecen las comadrejitas, las mofetitas, las zarigüeyitas y las iguanitas cantando bajito.
+peso=0.57 | puntaje=0.51 | En mi historia aparecen las cornamusitas, las tubitas, las trompitas y las cornetitas cantando bajito.
+peso=0.85 | puntaje=0.63 | Inventé nombres cariñosos para un champuito, un acondicionadorcito, un perfumito y un desodorantito en mi cuento.
+peso=0.64 | puntaje=0.67 | Me encantan los koalitos, los panditos, los jaguarcitos y los pumitos porque se ven tiernos en el dibujo.
+peso=0.80 | puntaje=0.65 | Dibujé un focito, un bombillito, un ventiladorcito y un calefactorcito con caritas sonrientes y mejillas rosadas.
+peso=0.68 | puntaje=0.65 | Ellos calculan, suman, restan y multiplican mientras yo los miro desde la ventana.
+peso=0.57 | puntaje=0.57 | A veces sueño con las rosas, las margaritas, las orquídeas y las violetas y me despierto sonriendo.
+peso=0.87 | puntaje=0.68 | En mi historia aparecen las vaqueritas, las toreritas, las boxeadoritas y las luchadoritas cantando bajito.
+peso=0.59 | puntaje=0.55 | Mi historia quedó empapada, caliente, tibia y ardiente y quiero contarla otra vez.
+peso=0.64 | puntaje=0.66 | Ayer emití, omití, recibí y percibí hasta quedarme cansada.
+peso=0.71 | puntaje=0.68 | Me imagino un milanito, un azorcito, un cernícalito y un buitrito jugando cerquita de mí.
+peso=0.82 | puntaje=0.53 | Hoy vi una hacienda, una granja, una finca y una aldea en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.69 | puntaje=0.53 | Ayer junté, asé, saboreé y mastiqué hasta quedarme cansada.
+peso=0.61 | puntaje=0.55 | Inventé nombres cariñosos para una cataratita, una fuentita, una cuevita y una grutita en mi cuento.
+peso=0.74 | puntaje=0.68 | Me imagino una jacarandita, una ceibita, una arenita y una piedrita jugando cerquita de mí.
+peso=0.82 | puntaje=0.56 | Inventé nombres cariñosos para una batita, una corbatita, una pulserita y una diademita en mi cuento.
+peso=0.68 | puntaje=0.57 | Ayer sufrí, pulí, sacudí y aplaudí hasta quedarme cansada.
+peso=0.64 | puntaje=0.63 | Mis dibujos quedaron dobles, triples, múltiples y escasos y los guardé en mi carpeta.
+peso=0.68 | puntaje=0.57 | El cuento de hoy fue soleadísimo, nubladísimo, lluviosísimo y ventosísimo y me hizo reír mucho.
+peso=0.64 | puntaje=0.54 | En el dibujo aparecen los fideos, los tomates, los pepinos y los pimientos por todas partes.
+peso=0.87 | puntaje=0.50 | En mi cuaderno dibujé un caldo, un puré, un espagueti y un macarrón y les puse colores alegres.
+peso=0.87 | puntaje=0.62 | Quiero aprender más sobre las carpetas, las libretas, las hojas y las tarjetas cuando vaya a la biblioteca.
+peso=0.75 | puntaje=0.62 | ¿Ayer descargaste, bajaste, entraste y llegaste con tus amigos en el parque?
+peso=0.79 | puntaje=0.54 | Conté los vencejos, los abejarucos, los cuclillos y los escarabajos mientras jugaba en el patio.
+peso=0.57 | puntaje=0.67 | Ayer calculé, sumé, resté y multipliqué hasta quedarme cansada.
+peso=0.74 | puntaje=0.64 | Si pudiera elegir, guardaría una gallina, una tortuga, una rana y una serpiente en mi caja de tesoros.
+peso=0.84 | puntaje=0.54 | En el dibujo aparecen los poetas, los novelistas, los dramaturgos y los escultores por todas partes.
+peso=0.57 | puntaje=0.66 | En mi historia aparecen las grullitas, las avutarditas, las urracitas y las carracitas cantando bajito.
+peso=0.78 | puntaje=0.58 | Quiero aprender más sobre las mesetas, las llanuras, las praderas y las sabanas cuando vaya a la biblioteca.
+peso=0.58 | puntaje=0.64 | Nosotros cuidamos, alimentamos, bañamos y peinamos juntos en la escuela.
+peso=0.56 | puntaje=0.64 | Me imagino una tortillita, una quesadillita, una enchiladita y una arepita jugando cerquita de mí.
+peso=0.86 | puntaje=0.57 | Quiero dibujar otra vez las doctoritas, las enfermeritas, las bomberitas y las cocineritas con lápices de colores.
+peso=0.66 | puntaje=0.64 | Mis dibujos quedaron complejos, faciles, dificiles y posibles y los guardé en mi carpeta.
+peso=0.58 | puntaje=0.54 | Me encantan los vaqueritos, los jinetitos, los toreritos y los boxeadorcitos porque se ven tiernos en el dibujo.
+peso=0.83 | puntaje=0.55 | Hoy vi un héroe, un genio, un duende y un elfo en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.76 | puntaje=0.61 | En mi historia aparecen las vecinitas, las compañeritas, las maestritas y las profesoritas cantando bajito.
+peso=0.78 | puntaje=0.54 | En mi historia aparecen las rocitas, las esmeralditas, las platitas y las barbitas cantando bajito.
+peso=0.65 | puntaje=0.57 | Quiero dibujar otra vez los mapitos, los pincelitos, los lienzitos y los caballetitos con lápices de colores.
+peso=0.86 | puntaje=0.53 | Mañana estrecharé, llenaré, vaciaré y derramaré si el día está bonito.
+peso=0.77 | puntaje=0.64 | Quiero prohibir, exhibir, decidir y coincidir cuando tenga un ratito libre.
+peso=0.87 | puntaje=0.53 | A veces sueño con los uniformes, los disfraces, los collares y los anillos y me despierto sonriendo.
+peso=0.59 | puntaje=0.60 | Si pudiera, rompería, viviría, escribiría y describiría todo el día sin parar.
+peso=0.82 | puntaje=0.62 | En mi cuaderno dibujé un yate, un submarino, un avión y un helicóptero y les puse colores alegres.
+peso=0.78 | puntaje=0.58 | Mi historia quedó doble, triple, múltiple y escasa y quiero contarla otra vez.
+peso=0.84 | puntaje=0.59 | Mañana golpearé, palmearé, chasquearé y rechinaré si el día está bonito.
+peso=0.76 | puntaje=0.51 | Cuando era más pequeña, achicaba, alargaba, acortaba y ensanchaba en el patio de la escuela.
+peso=0.76 | puntaje=0.52 | Si pudiera, salpicaría, gotearía, chorrearía y burbujearía todo el día sin parar.
+peso=0.61 | puntaje=0.67 | Mis historias quedaron misteriosas, extrañas, comunes y especiales y las leí en voz alta.
+peso=0.63 | puntaje=0.66 | Conté los repollos, los rábanos, los betabeles y los camotes mientras jugaba en el patio.
+peso=0.85 | puntaje=0.53 | Mi dibujo quedó temporal, permanente, fugaz y duradero y lo pegué en la pared.
+peso=0.76 | puntaje=0.51 | ¿Ayer imaginaste, miraste, observaste y escuchaste con tus amigos en el parque?
+peso=0.58 | puntaje=0.62 | Yo lavo, seco, limpio y plancho cuando estoy contenta y tranquila.
+peso=0.55 | puntaje=0.62 | Quiero hablar, gritar, susurrar y murmurar cuando tenga un ratito libre.
+peso=0.85 | puntaje=0.54 | Cuando era más pequeña, inclinaba, enderezaba, estiraba y agrandaba en el patio de la escuela.
+peso=0.86 | puntaje=0.62 | Mis dibujos quedaron toscos, elegantes, descuidados y coquetos y los guardé en mi carpeta.
+peso=0.56 | puntaje=0.55 | Cuando era más pequeña, madrugaba, trasnochaba, trabajaba y estudiaba en el patio de la escuela.
+peso=0.64 | puntaje=0.54 | Ellos viajan, exploran, buscan y señalan mientras yo los miro desde la ventana.
+peso=0.70 | puntaje=0.52 | Si pudiera elegir, guardaría un doctor, un enfermero, un bombero y un cocinero en mi caja de tesoros.
+peso=0.76 | puntaje=0.63 | Me imagino una cacatúa, una alondra, una avefría y una espátula cerquita de mí mientras juego en el patio.
+peso=0.68 | puntaje=0.52 | Hoy vi una columna, una mandíbula, una encía y una saliva en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.76 | puntaje=0.56 | Estoy calculando, sumando, restando y multiplicando sin hacer mucho ruido.
+peso=0.64 | puntaje=0.63 | ¿Ayer caminaste, dibujaste, pintaste y cocinaste con tus amigos en el parque?
+peso=0.78 | puntaje=0.52 | En mi cuaderno dibujé una sanguijuela, una anémona, una esponja y una vieira y les puse colores alegres.
+peso=0.79 | puntaje=0.66 | Quiero deslizar, patinar, escalar y trepar cuando tenga un ratito libre.
+peso=0.75 | puntaje=0.56 | Quiero chirriar, ladrar, maullar y relinchar cuando tenga un ratito libre.
+peso=0.63 | puntaje=0.57 | En el dibujo aparecen los gonges, los triángulos, los cascabeles y los güiros por todas partes.
+peso=0.70 | puntaje=0.60 | El cuento de hoy fue llenísimo, profundísimo, cercanísimo y lejanísimo y me hizo reír mucho.
+peso=0.85 | puntaje=0.52 | Si pudiera elegir, guardaría un ganso, un ibis, un chorlito y un charrán en mi caja de tesoros.
+peso=0.74 | puntaje=0.61 | En el dibujo aparecen los polvos, los cristales, los diamantes y los rubíes por todas partes.
+peso=0.74 | puntaje=0.62 | Me imagino un velo, un pañuelo, un mocasín y un tacón cerquita de mí mientras juego en el patio.
+peso=0.85 | puntaje=0.58 | Mi historia quedó incómoda, amplia, espaciosa y ventilada y quiero contarla otra vez.
+peso=0.55 | puntaje=0.60 | En mi historia aparecen los estadiitos, los gimnasiitos, los zoológiquitos y los acuariitos cantando bajito.
+peso=0.69 | puntaje=0.51 | Yo ordeno, clasifico, agrupo y separo cuando estoy contenta y tranquila.
+peso=0.82 | puntaje=0.57 | Quiero descargar, bajar, entrar y llegar cuando tenga un ratito libre.
+peso=0.55 | puntaje=0.61 | Quiero aprender más sobre los armadillos, los chimpances, los orangutanes y los babuinos cuando vaya a la biblioteca.
+peso=0.72 | puntaje=0.55 | Me imagino un ceramistito, un artesanito, un joyerito y un relojerito jugando cerquita de mí.
+peso=0.77 | puntaje=0.56 | Inventé nombres cariñosos para una lechuzita, una palomita, una abejita y una arañita en mi cuento.
+peso=0.85 | puntaje=0.54 | Dibujé un monopatincito, un triciclito, un barcito y un velerito con caritas sonrientes y mejillas rosadas.
+peso=0.69 | puntaje=0.59 | Guardé una avispita, una polillita, una termitita y una mantisita en una cajita de cartón con una cinta azul.
+peso=0.68 | puntaje=0.60 | Me imagino un tendoncito, un cartílaguito, un cráneito y un esqueletito jugando cerquita de mí.
+peso=0.76 | puntaje=0.65 | Me encantan los besugitos, los sargitos, los pargitos y los meritos porque se ven tiernos en el dibujo.
+peso=0.67 | puntaje=0.64 | En mi cuaderno dibujé una espinaca, una acelga, una calabaza y una berenjena y les puse colores alegres.
+peso=0.68 | puntaje=0.58 | Dibujé un golito, un tantito, un puntito y un torneito con caritas sonrientes y mejillas rosadas.
+peso=0.56 | puntaje=0.58 | A veces sueño con los patios, los aulas, los pupitres y los archivadores y me despierto sonriendo.
+peso=0.79 | puntaje=0.65 | Me gustan las pieles, las sangres, las venas y las arterias porque cada uno tiene algo especial.
+peso=0.72 | puntaje=0.66 | Conté los fliscornos, los clarines, los órganos y los clavecines mientras jugaba en el patio.
+peso=0.75 | puntaje=0.59 | Ellos esconden, venden, cosen y tejen mientras yo los miro desde la ventana.
+peso=0.71 | puntaje=0.62 | Ayer mejoré, empeoré, cambié y transformé hasta quedarme cansada.
+peso=0.66 | puntaje=0.54 | Si pudiera, regresaría, quedaría, esperaría y tardaría todo el día sin parar.
+peso=0.82 | puntaje=0.53 | Cuando era más pequeña, lavaba, secaba, limpiaba y planchaba en el patio de la escuela.
+peso=0.82 | puntaje=0.62 | Mis historias quedaron fragiles, resistentes, fuertes y debiles y las leí en voz alta.
+peso=0.84 | puntaje=0.63 | Guardé un mapito, un pincelito, un lienzito y un caballetito en una cajita de cartón con una cinta azul.
+peso=0.64 | puntaje=0.61 | Nosotros escondemos, vendemos, cosemos y tejemos juntos en la escuela.
+peso=0.73 | puntaje=0.62 | Me encantan los huroncitos, los visoncitos, los antílopitos y los tapircitos porque se ven tiernos en el dibujo.
+peso=0.79 | puntaje=0.58 | Me encantan las haditas, las sirenitas, las ninfitas y las musitas porque se ven tiernos en el dibujo.
+peso=0.72 | puntaje=0.55 | Conté las papelerías, las librerías, las jugueterías y las zapaterías mientras jugaba en el patio.
+peso=0.64 | puntaje=0.51 | Me gustan las vecinas, las compañeras, las maestras y las profesoras porque cada uno tiene algo especial.
+peso=0.69 | puntaje=0.63 | ¿Tú cantas, bailas, saltas y nadas cuando estás aburrido en casa?
+peso=0.82 | puntaje=0.62 | Quiero crujir y batir cuando tenga un ratito libre.
+peso=0.66 | puntaje=0.51 | En mi historia aparecen los zafiritos, los topaciitos, los ópalitos y los cuarzitos cantando bajito.
+peso=0.82 | puntaje=0.67 | Hoy vi un polvo, un cristal, un diamante y un rubí en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.77 | puntaje=0.65 | Guardé un emuito, un casuariito, un nanduito y un faisancito en una cajita de cartón con una cinta azul.
+peso=0.56 | puntaje=0.65 | Conté las panaderas, las granjeras, las jardineras y las pintoras mientras jugaba en el patio.
+peso=0.75 | puntaje=0.57 | Conté las cornamusas, las tubas, las trompas y las cornetas mientras jugaba en el patio.
+peso=0.79 | puntaje=0.51 | Si pudiera elegir, guardaría una loba, una cierva, una mona y una elefanta en mi caja de tesoros.
+peso=0.86 | puntaje=0.50 | Si pudiera elegir, guardaría una tenca, una piraña, una arapaima y una águila en mi caja de tesoros.
+peso=0.81 | puntaje=0.51 | Ellos juntan, asan, saborean y mastican mientras yo los miro desde la ventana.
+peso=0.87 | puntaje=0.67 | Hoy vi un hotel, un hostal, un aeropuerto y un metro en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.71 | puntaje=0.64 | Dibujé una hadita, una sirenita, una ninfita y una musita con caritas sonrientes y mejillas rosadas.
+peso=0.69 | puntaje=0.54 | Si pudiera elegir, guardaría una hija, una niña, una muchacha y una adulta en mi caja de tesoros.
+peso=0.78 | puntaje=0.59 | Mis historias quedaron derechas, rojas, amarillas y moradas y las leí en voz alta.
+peso=0.77 | puntaje=0.59 | Mi dibujo quedó creativo, imaginativo, ingenioso y torpe y lo pegué en la pared.
+peso=0.85 | puntaje=0.57 | Mi dibujo quedó duro, flexible, rígido y elástico y lo pegué en la pared.
+peso=0.63 | puntaje=0.64 | ¿Tú prohibes, exhibes, decides y coincides cuando estás aburrido en casa?
+peso=0.78 | puntaje=0.59 | Inventé nombres cariñosos para un fideito, un tomatito, un pepinito y un pimientito en mi cuento.
+peso=0.56 | puntaje=0.54 | Estoy resistiendo, desistiendo, asistiendo y existiendo sin hacer mucho ruido.
+peso=0.62 | puntaje=0.67 | Cuando era más pequeña, balaba, graznaba, piaba y gorjeaba en el patio de la escuela.
+peso=0.86 | puntaje=0.54 | Ellos croan, corren, comen y beben mientras yo los miro desde la ventana.
+peso=0.68 | puntaje=0.55 | En mi historia aparecen las peritas, las uvitas, las naranjitas y las mandarinitas cantando bajito.
+peso=0.59 | puntaje=0.66 | Mis dibujos quedaron furiosos, calmados, tranquilos y nerviosos y los guardé en mi carpeta.
+peso=0.62 | puntaje=0.64 | Si pudiera elegir, guardaría una azotea, una chimenea, una estufa y una nevera en mi caja de tesoros.
+peso=0.70 | puntaje=0.59 | Dibujé una amapolita, una magnoliita, una palmerita y una acaciita con caritas sonrientes y mejillas rosadas.
+peso=0.83 | puntaje=0.58 | Mi dibujo quedó soleado, nublado, lluvioso y ventoso y lo pegué en la pared.
+peso=0.61 | puntaje=0.56 | En mi historia aparecen los campitos, los praditos, los huertitos y los invernaderitos cantando bajito.
+peso=0.84 | puntaje=0.53 | Puse los cafeitos, los teitos, los heladitos y los bizcochitos en fila sobre la mesa para contarlos despacio.
+peso=0.62 | puntaje=0.54 | Dibujé una yeguita, una burrita, una conejita y una gatita con caritas sonrientes y mejillas rosadas.
+peso=0.59 | puntaje=0.63 | Conté los zafiros, los topacios, los ópalos y los cuarzos mientras jugaba en el patio.
+peso=0.60 | puntaje=0.57 | En mi historia aparecen las gelatinitas, las natillitas, las compotitas y las bebiditas cantando bajito.
+peso=0.63 | puntaje=0.57 | Quiero regresar, quedar, esperar y tardar cuando tenga un ratito libre.
+peso=0.63 | puntaje=0.68 | Si pudiera, ordenaría, clasificaría, agruparía y separaría todo el día sin parar.
+peso=0.65 | puntaje=0.67 | Yo coloreo, trazo, borro y subrayo cuando estoy contenta y tranquila.
+peso=0.69 | puntaje=0.64 | Si pudiera, viajaría, exploraría, buscaría y señalaría todo el día sin parar.
+peso=0.78 | puntaje=0.50 | En mi cuaderno dibujé una ceja, una pestaña, una mejilla y una nariz y les puse colores alegres.
+peso=0.63 | puntaje=0.51 | Conté las natas, las harinas, las avenas y las quinuas mientras jugaba en el patio.
+peso=0.85 | puntaje=0.59 | Ayer descansé, levanté, paré y giré hasta quedarme cansada.
+peso=0.83 | puntaje=0.55 | Quiero dibujar otra vez las palitas, las mangueritas, las macetitas y las semillitas con lápices de colores.
+peso=0.83 | puntaje=0.52 | Nosotros lavamos, secamos, limpiamos y planchamos juntos en la escuela.
+peso=0.72 | puntaje=0.62 | Si pudiera elegir, guardaría un dragón, un unicornio, un centauro y un fauno en mi caja de tesoros.
+peso=0.80 | puntaje=0.57 | A veces sueño con los saxofones, los clarinetes, los trombones y los acordeones y me despierto sonriendo.
+peso=0.65 | puntaje=0.63 | Me gustan las cejas, las pestañas, las mejillas y las narices porque cada uno tiene algo especial.
+peso=0.86 | puntaje=0.56 | Mis historias quedaron torcidas, huecas, sólidas y vacías y las leí en voz alta.
+peso=0.56 | puntaje=0.54 | Quiero dibujar otra vez las lavadoritas, las secadoritas, las planchitas y las aspiradoritas con lápices de colores.
+peso=0.73 | puntaje=0.56 | El cuento de hoy fue misteriosísimo, extranísimo, comunísimo y especialísimo y me hizo reír mucho.
+peso=0.68 | puntaje=0.53 | Mañana repartiré, permitiré, admitiré y transmitiré si el día está bonito.
+peso=0.64 | puntaje=0.61 | Mis dibujos quedaron derechos, rojos, amarillos y morados y los guardé en mi carpeta.
+peso=0.70 | puntaje=0.54 | Me imagino una corredora, una patinadora, una científica y una ingeniera cerquita de mí mientras juego en el patio.
+peso=0.55 | puntaje=0.58 | Me imagino un diplomito, un certificadito, un examencito y un recreito jugando cerquita de mí.
+peso=0.74 | puntaje=0.55 | Mañana emitiré, omitiré, recibiré y percibiré si el día está bonito.
+peso=0.79 | puntaje=0.62 | Mis historias quedaron duras, flexibles, rígidas y elásticas y las leí en voz alta.
+peso=0.59 | puntaje=0.57 | A veces sueño con los príncipes, los marineros, los pilotos y los conductores y me despierto sonriendo.
+peso=0.66 | puntaje=0.61 | Yo enseño, practico, repaso y memorizo cuando estoy contenta y tranquila.
+peso=0.87 | puntaje=0.56 | Inventé un cuento con una hada, una sirena, una ninfa y una musa, con una aventura sorpresa.
+peso=0.56 | puntaje=0.60 | Inventé nombres cariñosos para una lágrimita, una ciudadita, una callita y una avenidita en mi cuento.
+peso=0.85 | puntaje=0.52 | Me encantan las clíniquitas, las comisaríitas, las alcaldíitas y las embajaditas porque se ven tiernos en el dibujo.
+peso=0.56 | puntaje=0.57 | En mi historia aparecen los muslitos, los tobillitos, los taloncitos y los cerebritos cantando bajito.
+peso=0.84 | puntaje=0.62 | El cuento de hoy fue groserísimo, generosísimo, egoistaísimo y humildísimo y me hizo reír mucho.
+peso=0.66 | puntaje=0.66 | Puse las diositas, las valquiriitas, las amazonitas y las barajitas en fila sobre la mesa para contarlos despacio.
+peso=0.68 | puntaje=0.51 | Me imagino una papa, una patata, una cebolla y una lechuga cerquita de mí mientras juego en el patio.
+peso=0.67 | puntaje=0.51 | Si pudiera elegir, guardaría un gorro, un abrigo, un pantalón y un vestido en mi caja de tesoros.
+peso=0.57 | puntaje=0.56 | En mi historia aparecen los cangrejitos, los camaroncitos, los salmoncitos y los atuncitos cantando bajito.
+peso=0.69 | puntaje=0.58 | Mis dibujos quedaron distintos, semejantes, opuestos y contrarios y los guardé en mi carpeta.
+peso=0.86 | puntaje=0.59 | El cuento de hoy fue orgullosísimo, sincerísimo, mentirosísimo y honestísimo y me hizo reír mucho.
+peso=0.79 | puntaje=0.50 | Nosotros juntamos, asamos, saboreamos y masticamos juntos en la escuela.
+peso=0.85 | puntaje=0.56 | Yo escondo, vendo, coso y tejo cuando estoy contenta y tranquila.
+peso=0.79 | puntaje=0.52 | El cuento de hoy fue estupendísimo, fabulosísimo, extraordinariísimo y sorprendentísimo y me hizo reír mucho.
+peso=0.73 | puntaje=0.53 | Yo camino, dibujo, pinto y cocino cuando estoy contenta y tranquila.
+peso=0.82 | puntaje=0.57 | En mi historia aparecen los cohetitos, los dirigiblitos, los semáforitos y los crucitos cantando bajito.
+peso=0.87 | puntaje=0.65 | Nosotros enseñamos, practicamos, repasamos y memorizamos juntos en la escuela.
+peso=0.63 | puntaje=0.55 | Hoy vi un maletín, un monedero, un bastón y un juguete en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.80 | puntaje=0.56 | Me encantan los monumentitos, los palaciitos, los templitos y los santuariitos porque se ven tiernos en el dibujo.
+peso=0.63 | puntaje=0.50 | Quiero dibujar otra vez las plazitas, las esquinitas, las aceritas y las vereditas con lápices de colores.
+peso=0.83 | puntaje=0.62 | Cuando era más pequeña, calculaba, sumaba, restaba y multiplicaba en el patio de la escuela.
+peso=0.63 | puntaje=0.68 | ¿Ayer coloreaste, trazaste, borraste y subrayaste con tus amigos en el parque?
+peso=0.62 | puntaje=0.55 | Si pudiera, doblaría, armaría, crearía e inventaría todo el día sin parar.
+peso=0.67 | puntaje=0.53 | En el dibujo aparecen las limonadas, las horchatas, las malteadas y las almendras por todas partes.
+peso=0.56 | puntaje=0.54 | Conté las nueces, las avellanas, las coliflores y las mesas mientras jugaba en el patio.
+peso=0.84 | puntaje=0.53 | Nosotros estallamos, zumbamos, silbamos y tarareamos juntos en la escuela.
+peso=0.70 | puntaje=0.65 | Me imagino una capitanita, una exploradorita, una inventorita y una maguita jugando cerquita de mí.
+peso=0.57 | puntaje=0.60 | Quiero madrugar, trasnochar, trabajar y estudiar cuando tenga un ratito libre.
+peso=0.81 | puntaje=0.52 | Me gustan los escaneres, los proyectores, los banjos y los ukeleles porque cada uno tiene algo especial.
+peso=0.83 | puntaje=0.62 | Me gustan los muslos, los tobillos, los talones y los cerebros porque cada uno tiene algo especial.
+peso=0.67 | puntaje=0.67 | Si pudiera, balaría, graznaría, piaría y gorjearía todo el día sin parar.
+peso=0.76 | puntaje=0.66 | Quiero dibujar otra vez los automovilitos, los carritos, los camioncitos y los patinetitos con lápices de colores.
+peso=0.82 | puntaje=0.55 | A veces sueño con las ancianas, las señoras, las damas y las amigas y me despierto sonriendo.
+peso=0.60 | puntaje=0.51 | Dibujé una sombrillita, una gorrita, una bufandita y una chaquetita con caritas sonrientes y mejillas rosadas.
+peso=0.59 | puntaje=0.52 | Quiero aprender más sobre los automoviles, los carros, los camiones y los patinetes cuando vaya a la biblioteca.
+peso=0.80 | puntaje=0.54 | Yo viajo, exploro, busco y señalo cuando estoy contenta y tranquila.
+peso=0.76 | puntaje=0.50 | Si pudiera elegir, guardaría una llama, una alpaca, una vicuña y una gacela en mi caja de tesoros.
+peso=0.60 | puntaje=0.52 | Dibujé un aceitito, un caramelito, un chiclito y un bomboncito con caritas sonrientes y mejillas rosadas.
+peso=0.61 | puntaje=0.59 | Mañana espumaré, brillaré, alumbraré e iluminaré si el día está bonito.
+peso=0.71 | puntaje=0.54 | Me imagino una nécora, una holoturia, una gorgonia y una aguaviva cerquita de mí mientras juego en el patio.
+peso=0.86 | puntaje=0.65 | Hoy vi un teléfono, un televisor, un ordenador y un computador en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.59 | puntaje=0.61 | Hoy caminé llenamente, profundamente, cercanamente y lejanamente por el parque con mi familia.
+peso=0.67 | puntaje=0.63 | Inventé un cuento con un científico, un ingeniero, un arquitecto y un abogado, con una aventura sorpresa.
+peso=0.62 | puntaje=0.55 | Quiero dibujar otra vez las abubillitas, las sopitas, las ensaladitas y las pizzitas con lápices de colores.
+peso=0.61 | puntaje=0.60 | Me gustan los cominos, los curryes, los pimentones y los vinagres porque cada uno tiene algo especial.
+peso=0.69 | puntaje=0.57 | Quiero aprender más sobre los hombros, los brazos, los codos y los dedos cuando vaya a la biblioteca.
+peso=0.83 | puntaje=0.66 | Inventé un cuento con un andén, un callejón, un bulevar y un paseo, con una aventura sorpresa.
+peso=0.58 | puntaje=0.52 | Ellos balan, graznan, pian y gorjean mientras yo los miro desde la ventana.
+peso=0.74 | puntaje=0.56 | Si pudiera, tragaría, chuparía, notaría y fabricaría todo el día sin parar.
+peso=0.60 | puntaje=0.61 | Inventé nombres cariñosos para un abuelito, un hermanito, un tíito y un primito en mi cuento.
+peso=0.80 | puntaje=0.56 | Mi dibujo quedó pequeño, enorme, diminuto e inmenso y lo pegué en la pared.
+peso=0.81 | puntaje=0.52 | Cuando era más pequeña, hablaba, gritaba, susurraba y murmuraba en el patio de la escuela.
+peso=0.83 | puntaje=0.61 | Puse las tablitas, las castañuelitas, las sonajitas y las clavitas en fila sobre la mesa para contarlos despacio.
+peso=0.74 | puntaje=0.63 | Guardé un aguacatito, un limoncito, un meloncito y un plátanito en una cajita de cartón con una cinta azul.
+peso=0.74 | puntaje=0.57 | Dibujé una guayabita, una ciruelita, una cerezita y una frambuesita con caritas sonrientes y mejillas rosadas.
+peso=0.62 | puntaje=0.61 | Inventé nombres cariñosos para una gaviotita, una golondrinita, una cigüeñita y una garzita en mi cuento.
+peso=0.75 | puntaje=0.65 | Hoy vi un pato, un pavo, un camaleón y un calamar en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.65 | puntaje=0.59 | En el dibujo aparecen los eclipses, los amaneceres, los atardeceres y los crepúsculos por todas partes.
+peso=0.61 | puntaje=0.59 | Quiero aprender más sobre las lentejas, las habichuelas, las arvejas y las zanahorias cuando vaya a la biblioteca.
+peso=0.79 | puntaje=0.55 | En el dibujo aparecen los hamsteres, los sapos, los lagartos y los cocodrilos por todas partes.
+peso=0.61 | puntaje=0.65 | En mi historia aparecen los luciitos, los barbitos, los bagritos y los siluritos cantando bajito.
+peso=0.66 | puntaje=0.56 | Me encantan los pegamentitos, los cartoncitos, los papelitos y los sobritos porque se ven tiernos en el dibujo.
+peso=0.75 | puntaje=0.65 | Me imagino un tucán, un colibrí, un gorrión y un halcón cerquita de mí mientras juego en el patio.
+peso=0.83 | puntaje=0.62 | Me gustan los jilgueros, los verderones, los pinzones y los estorninos porque cada uno tiene algo especial.
+peso=0.84 | puntaje=0.52 | Guardé una papita, una patatita, una cebollita y una lechuguita en una cajita de cartón con una cinta azul.
+peso=0.65 | puntaje=0.64 | Inventé nombres cariñosos para un bongoito, una vacita, una ovejita y una cabrita en mi cuento.
+peso=0.67 | puntaje=0.55 | Nosotros gateamos, marchamos, desfilamos y paseamos juntos en la escuela.
+peso=0.88 | puntaje=0.56 | Mis historias quedaron indecisas, optimistas, pesimistas y realistas y las leí en voz alta.
+peso=0.65 | puntaje=0.51 | Quiero aprender más sobre los capullos, los bosques, los montes y los volcanes cuando vaya a la biblioteca.
+peso=0.71 | puntaje=0.53 | Me encantan los charangitos, los oboitos, los fagotitos y los cornitos porque se ven tiernos en el dibujo.
+peso=0.87 | puntaje=0.66 | Me imagino una rosa, una margarita, una orquídea y una violeta cerquita de mí mientras juego en el patio.
+peso=0.71 | puntaje=0.58 | Me gustan los pintores, los escritores, los músicos y los actores porque cada uno tiene algo especial.
+peso=0.63 | puntaje=0.67 | Hoy vi una limonada, una horchata, una malteada y una almendra en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.55 | puntaje=0.50 | Me imagino una barbera, una veterinaria, una farmacéutica y una bibliotecaria cerquita de mí mientras juego en el patio.
+peso=0.59 | puntaje=0.54 | Mi historia quedó limpia, sucia, pulida y oxidada y quiero contarla otra vez.
+peso=0.62 | puntaje=0.65 | Guardé una moscita, una libélulita, una mariquitita y una ardillita en una cajita de cartón con una cinta azul.
+peso=0.62 | puntaje=0.62 | Quiero aprender más sobre las hierbas, las malezas, las enredaderas y las hiedras cuando vaya a la biblioteca.
+peso=0.76 | puntaje=0.63 | Inventé un cuento con un arrecife, un islote, un puerto y un faro, con una aventura sorpresa.
+peso=0.55 | puntaje=0.67 | Mi dibujo quedó áspero, rugoso, liso y blando y lo pegué en la pared.
+peso=0.71 | puntaje=0.52 | Quiero aprender más sobre las lobas, las ciervas, las monas y las elefantas cuando vaya a la biblioteca.
+peso=0.80 | puntaje=0.62 | Quiero dibujar otra vez los mirlitos, los zorzalitos, los petirrojitos y los ruisenorcitos con lápices de colores.
+peso=0.66 | puntaje=0.63 | Me imagino un bonitito, un boqueroncito, un arenquito y un esturioncito jugando cerquita de mí.
+peso=0.70 | puntaje=0.59 | ¿Tú inclinas, enderezas, estiras y agrandas cuando estás aburrido en casa?
+peso=0.70 | puntaje=0.64 | Conté los koalas, los pandas, los jaguares y los pumas mientras jugaba en el patio.
+peso=0.82 | puntaje=0.56 | Conté las caracolas, las conchas, las lapas y las cañaíllas mientras jugaba en el patio.
+peso=0.85 | puntaje=0.65 | Hoy caminé completamente, incompletamente, totalmente y parcialmente por el parque con mi familia.
+peso=0.78 | puntaje=0.63 | Guardé un pollito, un pescadito, un jamoncito y un tocinito en una cajita de cartón con una cinta azul.
+peso=0.69 | puntaje=0.61 | En el dibujo aparecen las presidentas, las reinas, las princesas y las marineras por todas partes.
+peso=0.81 | puntaje=0.63 | Mañana relataré, nombraré, deletrearé y pronunciaré si el día está bonito.
+peso=0.70 | puntaje=0.50 | Me imagino un saxofón, un clarinete, un trombón y un acordeón cerquita de mí mientras juego en el patio.
+peso=0.73 | puntaje=0.56 | Ellos descansan, levantan, paran y giran mientras yo los miro desde la ventana.
+peso=0.66 | puntaje=0.56 | Ellos cumplen, suplen, abren y cubren mientras yo los miro desde la ventana.
+peso=0.70 | puntaje=0.59 | Guardé una tareita, una leccioncita, una clasita y una pizarrita en una cajita de cartón con una cinta azul.
+peso=0.82 | puntaje=0.63 | En el dibujo aparecen las licras, las madres, las abuelas y las hermanas por todas partes.
+peso=0.68 | puntaje=0.66 | Yo hablo, grito, susurro y murmuro cuando estoy contenta y tranquila.
+peso=0.64 | puntaje=0.61 | Dibujé una pimientita, una mostazita, una mayonesita y una salsita con caritas sonrientes y mejillas rosadas.
+peso=0.78 | puntaje=0.58 | El cuento de hoy fue obedientísimo, ordenadísimo, desordenadísimo y puntualísimo y me hizo reír mucho.
+peso=0.79 | puntaje=0.67 | Mi historia quedó cuadrada, triangular, rectangular y ovalada y quiero contarla otra vez.
+peso=0.79 | puntaje=0.58 | Inventé un cuento con un repollo, un rábano, un betabel y un camote, con una aventura sorpresa.
+peso=0.59 | puntaje=0.63 | Mis dibujos quedaron finos, gordos, flacos y redondos y los guardé en mi carpeta.
+peso=0.75 | puntaje=0.60 | Puse las iglesiitas, las catedralitas, las capillitas y las mezquititas en fila sobre la mesa para contarlos despacio.
+peso=0.56 | puntaje=0.51 | El cuento de hoy fue cuadradísimo, triangularísimo, rectangularísimo y ovaladísimo y me hizo reír mucho.
+peso=0.59 | puntaje=0.51 | Yo presido, resido, insisto y persisto cuando estoy contenta y tranquila.
+peso=0.88 | puntaje=0.58 | En mi historia aparecen los merenguitos, los sofaitos, los silloncitos y los escritoriitos cantando bajito.
+peso=0.84 | puntaje=0.57 | Inventé un cuento con una panadera, una granjera, una jardinera y una pintora, con una aventura sorpresa.
+peso=0.83 | puntaje=0.51 | Me gustan los sellos, los paquetes, los regalos y los lazos porque cada uno tiene algo especial.
+peso=0.61 | puntaje=0.63 | En el dibujo aparecen los supermercados, los almacenes, los talleres y los hospitales por todas partes.
+peso=0.74 | puntaje=0.55 | Quiero dibujar otra vez los escanercitos, los proyectorcitos, los banjitos y los ukelelitos con lápices de colores.
+peso=0.58 | puntaje=0.66 | Nosotros coloreamos, trazamos, borramos y subrayamos juntos en la escuela.
+peso=0.73 | puntaje=0.60 | Me imagino un muellito, un puentito, un senderito y un caminito jugando cerquita de mí.
+peso=0.72 | puntaje=0.65 | ¿Ayer salpicaste, goteaste, chorreaste y burbujeaste con tus amigos en el parque?
+peso=0.60 | puntaje=0.55 | Ayer cuidé, alimenté, bañé y peiné hasta quedarme cansada.
+peso=0.66 | puntaje=0.59 | Inventé nombres cariñosos para un bocadillito, un tacito, un burritito y un tamalito en mi cuento.
+peso=0.61 | puntaje=0.56 | Si pudiera elegir, guardaría un tazón, un jarro, un termo y un mantel en mi caja de tesoros.
+peso=0.58 | puntaje=0.64 | Estoy descargando, bajando, entrando y llegando sin hacer mucho ruido.
+peso=0.55 | puntaje=0.52 | Me imagino un caldito, un pureito, un espaguetiito y un macarroncito jugando cerquita de mí.
+peso=0.59 | puntaje=0.65 | A veces sueño con los mandriles, los lemures, los suricatos y los tejones y me despierto sonriendo.
+peso=0.60 | puntaje=0.57 | Me gustan los pendientes, los brazaletes, los llaveros y los bolsos porque cada uno tiene algo especial.
+peso=0.74 | puntaje=0.62 | Quiero dibujar otra vez las papeleríitas, las libreríitas, las jugueteríitas y las zapateríitas con lápices de colores.
+peso=0.70 | puntaje=0.59 | Me imagino una tela, una lana, una seda y una organza cerquita de mí mientras juego en el patio.
+peso=0.58 | puntaje=0.51 | Hoy vi una yegua, una burra, una coneja y una gata en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.88 | puntaje=0.59 | Si pudiera, repararía, arreglaría, dañaría y estropearía todo el día sin parar.
+peso=0.80 | puntaje=0.52 | Cuando era más pequeña, empujaba, tiraba, arrastraba y cargaba en el patio de la escuela.
+peso=0.76 | puntaje=0.64 | Si pudiera elegir, guardaría una mina, una cantera, una duna y una nieve en mi caja de tesoros.
+peso=0.73 | puntaje=0.67 | Puse las babositas, las medusitas, las ostritas y las almejitas en fila sobre la mesa para contarlos despacio.
+peso=0.87 | puntaje=0.53 | Mañana empujaré, tiraré, arrastraré y cargaré si el día está bonito.
+peso=0.63 | puntaje=0.58 | Me imagino un lobo, un zorro, un ciervo y un castor cerquita de mí mientras juego en el patio.
+peso=0.60 | puntaje=0.59 | Cuando era más pequeña, salpicaba, goteaba, chorreaba y burbujeaba en el patio de la escuela.
+peso=0.64 | puntaje=0.52 | Yo calculo, sumo, resto y multiplico cuando estoy contenta y tranquila.
+peso=0.61 | puntaje=0.51 | Ellos hablan, gritan, susurran y murmuran mientras yo los miro desde la ventana.
+peso=0.64 | puntaje=0.57 | Mi historia quedó próxima, distante, interna y externa y quiero contarla otra vez.
+peso=0.76 | puntaje=0.51 | Si pudiera elegir, guardaría una jacaranda, una ceiba, una arena y una piedra en mi caja de tesoros.
+peso=0.83 | puntaje=0.64 | Hoy vi un hilo, un botón, un bolsillo y un cinturón en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.79 | puntaje=0.58 | Dibujé un niñito, un muchachito, un jovencito y un adultito con caritas sonrientes y mejillas rosadas.
+peso=0.58 | puntaje=0.53 | En mi historia aparecen los bocadillitos, los tacitos, los burrititos y los tamalitos cantando bajito.
+peso=0.66 | puntaje=0.62 | Ayer hablé, grité, susurré y murmuré hasta quedarme cansada.
+peso=0.88 | puntaje=0.54 | Me imagino un piojo, un ácaro, un pulgón y un gorgojo cerquita de mí mientras juego en el patio.
+peso=0.83 | puntaje=0.66 | Quiero dibujar otra vez los pinoncitos, los ajitos, los apiitos y los brocoliitos con lápices de colores.
+peso=0.81 | puntaje=0.55 | ¿Tú regresas, quedas, esperas y tardas cuando estás aburrido en casa?
+peso=0.77 | puntaje=0.64 | Quiero presidir, residir, insistir y persistir cuando tenga un ratito libre.
+peso=0.82 | puntaje=0.65 | Mis dibujos quedaron picantes, agrios, insípidos y aromáticos y los guardé en mi carpeta.
+peso=0.88 | puntaje=0.64 | Me encantan las tencitas, las pirañitas, las arapaimitas y las águilitas porque se ven tiernos en el dibujo.
+peso=0.69 | puntaje=0.55 | En mi historia aparecen los graneritos, los establitos, los corralitos y los gallineritos cantando bajito.
+peso=0.59 | puntaje=0.57 | Quiero barrer, toser, temer y deber cuando tenga un ratito libre.
+peso=0.82 | puntaje=0.52 | Me gustan los niños, los muchachos, los jovenes y los adultos porque cada uno tiene algo especial.
+peso=0.86 | puntaje=0.64 | Ellos espuman, brillan, alumbran e iluminan mientras yo los miro desde la ventana.
+peso=0.59 | puntaje=0.65 | Yo junto, aso, saboreo y mastico cuando estoy contenta y tranquila.
+peso=0.76 | puntaje=0.54 | Si pudiera elegir, guardaría un juez, un alcalde, un presidente y un rey en mi caja de tesoros.
+peso=0.71 | puntaje=0.60 | Puse las tortillitas, las quesadillitas, las enchiladitas y las arepitas en fila sobre la mesa para contarlos despacio.
+peso=0.67 | puntaje=0.59 | Me imagino una sábana, una colcha, una cortina y una alfombra cerquita de mí mientras juego en el patio.
+peso=0.57 | puntaje=0.56 | Inventé nombres cariñosos para una perita, una uvita, una naranjita y una mandarinita en mi cuento.
+peso=0.80 | puntaje=0.62 | A veces sueño con las rocas, las esmeraldas, las platas y las barbas y me despierto sonriendo.
+peso=0.86 | puntaje=0.58 | Puse los luchadorcitos, los gimnastitos, los atletitos y los futbolistitos en fila sobre la mesa para contarlos despacio.
+peso=0.73 | puntaje=0.56 | En mi cuaderno dibujé un caballo, un burro, un conejo y un ratón y les puse colores alegres.
+peso=0.85 | puntaje=0.64 | Mis dibujos quedaron misteriosos, extraños, comunes y especiales y los guardé en mi carpeta.
+peso=0.76 | puntaje=0.55 | Inventé un cuento con un bocadillo, un taco, un burrito y un tamal, con una aventura sorpresa.
+peso=0.77 | puntaje=0.66 | Mi dibujo quedó divertido, gracioso, chistoso y travieso y lo pegué en la pared.
+peso=0.71 | puntaje=0.51 | Si pudiera, gatearía, marcharía, desfilaría y pasearía todo el día sin parar.
+peso=0.67 | puntaje=0.56 | Quiero dibujar otra vez las salamandritas, las anaconditas, las pitoncitas y las tarántulitas con lápices de colores.
+peso=0.56 | puntaje=0.52 | Mi dibujo quedó distinto, semejante, opuesto y contrario y lo pegué en la pared.
+peso=0.65 | puntaje=0.62 | Puse las frentitas, las nucitas, las espalditas y las cinturitas en fila sobre la mesa para contarlos despacio.
+peso=0.88 | puntaje=0.67 | Quiero aprender más sobre los tendones, los cartílagos, los cráneos y los esqueletos cuando vaya a la biblioteca.
+peso=0.73 | puntaje=0.66 | A veces sueño con las joyerías, las ferreterías, las floristerías y las pastelerías y me despierto sonriendo.
+peso=0.74 | puntaje=0.54 | Inventé nombres cariñosos para un compasito, un transportadorcito, un diccionariito y un atlasito en mi cuento.
+peso=0.75 | puntaje=0.57 | Mi historia quedó encantador, agradable, acogedor y cómoda y quiero contarla otra vez.
+peso=0.85 | puntaje=0.56 | Puse los fliscornitos, los clarincitos, los órganitos y los clavecincitos en fila sobre la mesa para contarlos despacio.
+peso=0.56 | puntaje=0.52 | Mis historias quedaron incómodas, amplias, espaciosas y ventiladas y las leí en voz alta.
+peso=0.76 | puntaje=0.60 | Guardé un planetito, un cometito, un asteroidito y un meteorito en una cajita de cartón con una cinta azul.
+peso=0.71 | puntaje=0.65 | Estoy salpicando, goteando, chorreando y burbujeando sin hacer mucho ruido.
+peso=0.79 | puntaje=0.63 | El cuento de hoy fue fragilísimo, resistentísimo, fuertísimo y debilísimo y me hizo reír mucho.
+peso=0.64 | puntaje=0.62 | Dibujé una espinacita, una acelgita, una calabazita y una berenjenita con caritas sonrientes y mejillas rosadas.
+peso=0.79 | puntaje=0.51 | Inventé un cuento con una tía, una prima, una sobrina y una nieta, con una aventura sorpresa.
+peso=0.56 | puntaje=0.58 | Guardé un mirlito, un zorzalito, un petirrojito y un ruisenorcito en una cajita de cartón con una cinta azul.
+peso=0.77 | puntaje=0.54 | Hoy vi un poeta, un novelista, un dramaturgo y un escultor en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.64 | puntaje=0.55 | Me gustan los pingüinos, los tiburones, los delfines y los pulpos porque cada uno tiene algo especial.
+peso=0.74 | puntaje=0.66 | En mi historia aparecen las gigantitas, las vampiritas, las momiitas y las brujitas cantando bajito.
+peso=0.57 | puntaje=0.58 | Inventé un cuento con un tenista, un golfista, un esquiador y un surfista, con una aventura sorpresa.
+peso=0.65 | puntaje=0.58 | Mis dibujos quedaron dormidos, hambrientos, sedientos y enfermos y los guardé en mi carpeta.
+peso=0.57 | puntaje=0.64 | Me encantan los panaderitos, los carteritos, los granjeritos y los jardineritos porque se ven tiernos en el dibujo.
+peso=0.78 | puntaje=0.60 | Conté los bonitos, los boquerones, los arenques y los esturiones mientras jugaba en el patio.
+peso=0.57 | puntaje=0.52 | En mi historia aparecen los gavilancitos, los grillitos, los caracolitos y los gusanitos cantando bajito.
+peso=0.64 | puntaje=0.51 | A veces sueño con los pulgares, los pechos, los estómagos y los ombligos y me despierto sonriendo.
+peso=0.63 | puntaje=0.61 | Guardé una bodeguita, una gasolinerita, una rotondita y una glorietita en una cajita de cartón con una cinta azul.
+peso=0.60 | puntaje=0.58 | Inventé nombres cariñosos para una caracolita, una conchita, una lapita y una cañaíllita en mi cuento.
+peso=0.80 | puntaje=0.53 | Quiero aprender más sobre los linces, los mapaches, los erizos y los topos cuando vaya a la biblioteca.
+peso=0.69 | puntaje=0.52 | Guardé una chuletita, una costillita, una carnita y una mantequillita en una cajita de cartón con una cinta azul.
+peso=0.88 | puntaje=0.58 | Me imagino un lincito, un mapachito, un erizito y un topito jugando cerquita de mí.
+peso=0.72 | puntaje=0.53 | Inventé nombres cariñosos para una herramientita, una tuercita, una arandelita y una bisagrita en mi cuento.
+peso=0.63 | puntaje=0.60 | Quiero aprender más sobre las computadoras, las tabletas, las cámaras y las grabadoras cuando vaya a la biblioteca.
+peso=0.61 | puntaje=0.53 | Conté las esquiadoras, las buceadoras, las escaladoras y las montañeras mientras jugaba en el patio.
+peso=0.56 | puntaje=0.53 | Inventé un cuento con un raso, un encaje, un tul y un padre, con una aventura sorpresa.
+peso=0.74 | puntaje=0.57 | Me encantan las libreritas, las pescadoritas, las cazadoritas y las leñadoritas porque se ven tiernos en el dibujo.
+peso=0.64 | puntaje=0.57 | Guardé una cameliita, una gardeniita, una petuniita y una begoniita en una cajita de cartón con una cinta azul.
+peso=0.58 | puntaje=0.55 | Quiero aprender más sobre las caderas, las piernas, las rodillas y las pantorrillas cuando vaya a la biblioteca.
+peso=0.80 | puntaje=0.60 | A veces sueño con los mineros, los obreros, los campesinos y los pastores y me despierto sonriendo.
+peso=0.82 | puntaje=0.54 | Puse los diplomitos, los certificaditos, los examencitos y los recreitos en fila sobre la mesa para contarlos despacio.
+peso=0.87 | puntaje=0.67 | Si pudiera, leería, aprendería, comprendería y respondería todo el día sin parar.
+peso=0.60 | puntaje=0.56 | Estoy relatando, nombrando, deletreando y pronunciando sin hacer mucho ruido.
+peso=0.84 | puntaje=0.54 | ¿Ayer horneaste, mezclaste, cortaste y pegaste con tus amigos en el parque?
+peso=0.74 | puntaje=0.63 | Me encantan los tazoncitos, los jarritos, los termitos y los mantelitos porque se ven tiernos en el dibujo.
+peso=0.57 | puntaje=0.59 | Me encantan las amapolitas, las magnoliitas, las palmeritas y las acaciitas porque se ven tiernos en el dibujo.
+peso=0.84 | puntaje=0.61 | En mi historia aparecen las carniceríitas, las pescaderíitas, las fruteríitas y las verduleríitas cantando bajito.
+peso=0.84 | puntaje=0.65 | Ayer madrugué, trasnoché, trabajé y estudié hasta quedarme cansada.
+peso=0.71 | puntaje=0.52 | Guardé una pantallita, una impresorita, una fotocopiadorita y una arpita en una cajita de cartón con una cinta azul.
+peso=0.81 | puntaje=0.66 | Si pudiera elegir, guardaría una mochila, una maleta, una cartera y una billetera en mi caja de tesoros.
+peso=0.80 | puntaje=0.64 | Inventé nombres cariñosos para una sinagoguita, una torrita, una murallita y una fortalezita en mi cuento.
+peso=0.79 | puntaje=0.57 | Estoy croando, corriendo, comiendo y bebiendo sin hacer mucho ruido.
+peso=0.64 | puntaje=0.53 | Hoy caminé rotamente, enteramente, nuevamente y viejamente por el parque con mi familia.
+peso=0.74 | puntaje=0.63 | Puse los guanacitos, los dromedariitos, los mamutitos y los dinosauriitos en fila sobre la mesa para contarlos despacio.
+peso=0.84 | puntaje=0.61 | En mi historia aparecen los velitos, los pañuelitos, los mocasincitos y los taconcitos cantando bajito.
+peso=0.81 | puntaje=0.57 | Inventé un cuento con una bota, una chancla, una alpargata y una hebilla, con una aventura sorpresa.
+peso=0.61 | puntaje=0.58 | Yo prohibo, exhibo, decido y coincido cuando estoy contenta y tranquila.
+peso=0.68 | puntaje=0.56 | Dibujé una sanguijuelita, una anémonita, una esponjita y una vieirita con caritas sonrientes y mejillas rosadas.
+peso=0.75 | puntaje=0.59 | Me imagino una navajita, una coquinita, una chirlita y una tellinita jugando cerquita de mí.
+peso=0.61 | puntaje=0.66 | Ayer estreché, llené, vacié y derramé hasta quedarme cansada.
+peso=0.80 | puntaje=0.62 | Nosotros madrugamos, trasnochamos, trabajamos y estudiamos juntos en la escuela.
+peso=0.57 | puntaje=0.61 | Puse los bonititos, los boqueroncitos, los arenquitos y los esturioncitos en fila sobre la mesa para contarlos despacio.
+peso=0.87 | puntaje=0.52 | Dibujé una cocinita, una salita, una habitacioncita y una recámarita con caritas sonrientes y mejillas rosadas.
+peso=0.87 | puntaje=0.52 | Puse las camisetitas, las camisitas, las blusitas y las falditas en fila sobre la mesa para contarlos despacio.
+peso=0.72 | puntaje=0.53 | Puse las remolachitas, las yucitas, las batatitas y las manzanitas en fila sobre la mesa para contarlos despacio.
+peso=0.84 | puntaje=0.57 | Quiero dibujar otra vez los sobrinitos, los nietitos, los hijitos y los bebeitos con lápices de colores.
+peso=0.84 | puntaje=0.58 | Yo emprendo, absorbo, lamo y sorbo cuando estoy contenta y tranquila.
+peso=0.58 | puntaje=0.60 | En mi cuaderno dibujé un pendiente, un brazalete, un llavero y un bolso y les puse colores alegres.
+peso=0.59 | puntaje=0.56 | Ayer pregunté, contesté, expliqué y narré hasta quedarme cansada.
+peso=0.65 | puntaje=0.52 | El cuento de hoy fue verdaderísimo, realísimo, imaginariísimo y mágiquísimo y me hizo reír mucho.
+peso=0.66 | puntaje=0.64 | Si pudiera, sufriría, puliría, sacudiría y aplaudiría todo el día sin parar.
+peso=0.66 | puntaje=0.67 | Inventé un cuento con una conductora, una mecánica, una plomera y una carpintera, con una aventura sorpresa.
+peso=0.87 | puntaje=0.51 | Inventé nombres cariñosos para un elefantito, un leoncito, un tigrito y un hipopótamito en mi cuento.
+peso=0.77 | puntaje=0.64 | Quiero aprender más sobre las aduanas, las prisiones, las carceles y las fábricas cuando vaya a la biblioteca.
+peso=0.62 | puntaje=0.54 | Me gustan los carbonos, los hierros, los cobres y los oros porque cada uno tiene algo especial.
+peso=0.62 | puntaje=0.64 | Yo hilo, ato, desato y amarro cuando estoy contenta y tranquila.
+peso=0.58 | puntaje=0.61 | Me encantan los zapatitos, los calcetincitos, los guantitos y los sombreritos porque se ven tiernos en el dibujo.
+peso=0.76 | puntaje=0.50 | Quiero aprender más sobre las gallinas, las tortugas, las ranas y las serpientes cuando vaya a la biblioteca.
+peso=0.77 | puntaje=0.63 | Mañana chirriaré, ladraré, maullaré y relincharé si el día está bonito.
+peso=0.69 | puntaje=0.57 | Mi historia quedó sonora, estridente, melodiosa y armoniosa y quiero contarla otra vez.
+peso=0.78 | puntaje=0.57 | Cuando era más pequeña, presidía, residía, insistía y persistía en el patio de la escuela.
+peso=0.70 | puntaje=0.68 | Estoy gateando, marchando, desfilando y paseando sin hacer mucho ruido.
+peso=0.81 | puntaje=0.58 | Me encantan los capullitos, los bosquitos, los montitos y los volcancitos porque se ven tiernos en el dibujo.
+peso=0.72 | puntaje=0.50 | ¿Tú coloreas, trazas, borras y subrayas cuando estás aburrido en casa?
+peso=0.68 | puntaje=0.53 | Yo barro, toso, temo y debo cuando estoy contenta y tranquila.
+peso=0.61 | puntaje=0.58 | Quiero aprender más sobre los globos, los tambores, los pianos y los violines cuando vaya a la biblioteca.
+peso=0.84 | puntaje=0.66 | ¿Ayer reparaste, arreglaste, dañaste y estropeaste con tus amigos en el parque?
+peso=0.63 | puntaje=0.52 | Inventé nombres cariñosos para un tornadito, un terremotito, un temblorcito y un incendiito en mi cuento.
+peso=0.56 | puntaje=0.59 | Dibujé un chorizito, un bistecito, un filetito y un guisito con caritas sonrientes y mejillas rosadas.
+peso=0.83 | puntaje=0.67 | Me gustan las escarchas, las heladas, las sequías y las inundaciones porque cada uno tiene algo especial.
+peso=0.81 | puntaje=0.68 | Ellos madrugan, trasnochan, trabajan y estudian mientras yo los miro desde la ventana.
+peso=0.78 | puntaje=0.57 | Me imagino un gladiadorcito, un samuraiito, un ninjito y un villanito jugando cerquita de mí.
+peso=0.64 | puntaje=0.60 | ¿Tú lees, aprendes, comprendes y respondes cuando estás aburrido en casa?
+peso=0.86 | puntaje=0.56 | El cuento de hoy fue úniquísimo, diferentísimo, parecidísimo e igualísimo y me hizo reír mucho.
+peso=0.61 | puntaje=0.68 | Ellos arden, ceden, conceden y proceden mientras yo los miro desde la ventana.
+peso=0.77 | puntaje=0.63 | En mi cuaderno dibujé una cabaña, una choza, una mansión y una villa y les puse colores alegres.
+peso=0.74 | puntaje=0.67 | ¿Ayer estrechaste, llenaste, vaciaste y derramaste con tus amigos en el parque?
+peso=0.55 | puntaje=0.58 | ¿Ayer lloraste, bostezaste, estornudaste y respiraste con tus amigos en el parque?
+peso=0.84 | puntaje=0.60 | El cuento de hoy fue confundidísimo, segurísimo, insegurísimo y decididísimo y me hizo reír mucho.
+peso=0.68 | puntaje=0.66 | Nosotros retrocedemos, accedemos, excedemos y sucedemos juntos en la escuela.
+peso=0.64 | puntaje=0.65 | Estoy barriendo, tosiendo, temiendo y debiendo sin hacer mucho ruido.
+peso=0.80 | puntaje=0.64 | En el dibujo aparecen los tostadores, los hervidores, los cazos y los cucharones por todas partes.
+peso=0.81 | puntaje=0.52 | Guardé una papeleríita, una libreríita, una jugueteríita y una zapateríita en una cajita de cartón con una cinta azul.
+peso=0.63 | puntaje=0.56 | Conté los intestinos, los huesos, los músculos y los nervios mientras jugaba en el patio.
+peso=0.87 | puntaje=0.66 | El cuento de hoy fue espesísimo, liquidísimo, viscosísimo y cremosísimo y me hizo reír mucho.
+peso=0.77 | puntaje=0.51 | Inventé un cuento con un compás, un transportador, un diccionario y un atlas, con una aventura sorpresa.
+peso=0.68 | puntaje=0.55 | Quiero juntar, asar, saborear y masticar cuando tenga un ratito libre.
+peso=0.77 | puntaje=0.66 | Quiero aprender más sobre los dragones, los unicornios, los centauros y los faunos cuando vaya a la biblioteca.
+peso=0.65 | puntaje=0.59 | Mis historias quedaron correctas, incorrectas, exactas y aproximadas y las leí en voz alta.
+peso=0.64 | puntaje=0.50 | Hoy vi un bailarín, un nadador, un corredor y un patinador en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.74 | puntaje=0.51 | Nosotros recortamos, grapamos, perforamos y pesamos juntos en la escuela.
+peso=0.87 | puntaje=0.56 | Mañana mejoraré, empeoraré, cambiaré y transformaré si el día está bonito.
+peso=0.78 | puntaje=0.61 | En mi cuaderno dibujé un jilguero, un verderón, un pinzón y un estornino y les puse colores alegres.
+peso=0.79 | puntaje=0.57 | Mi historia quedó completa, incompleta, total y parcial y quiero contarla otra vez.
+peso=0.56 | puntaje=0.55 | Inventé un cuento con un elefante, un león, un tigre y un hipopótamo, con una aventura sorpresa.
+peso=0.74 | puntaje=0.62 | En mi historia aparecen las herreritas, las zapateritas, las modistitas y las peluqueritas cantando bajito.
+peso=0.64 | puntaje=0.63 | Hoy caminé deliciosamente, amargamente, saladamente y ácidamente por el parque con mi familia.
+peso=0.85 | puntaje=0.58 | Hoy vi una capitana, una exploradora, una inventora y una maga en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.87 | puntaje=0.51 | Hoy vi un hámster, un sapo, un lagarto y un cocodrilo en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.65 | puntaje=0.51 | Quiero aprender más sobre los tornados, los terremotos, los temblores y los incendios cuando vaya a la biblioteca.
+peso=0.77 | puntaje=0.51 | Quiero tragar, chupar, notar y fabricar cuando tenga un ratito libre.
+peso=0.69 | puntaje=0.50 | Puse los ñamitos, los jengibritos, los cilantritos y los perejilitos en fila sobre la mesa para contarlos despacio.
+peso=0.83 | puntaje=0.61 | Mis historias quedaron sanas, heridas, mareadas y aturdidas y las leí en voz alta.
+peso=0.80 | puntaje=0.58 | El cuento de hoy fue popularísimo, queridísimo, odiadísimo y amadísimo y me hizo reír mucho.
+peso=0.60 | puntaje=0.55 | Inventé nombres cariñosos para una botita, una chanclita, una alpargatita y una hebillita en mi cuento.
+peso=0.76 | puntaje=0.65 | ¿Ayer lavaste, secaste, limpiaste y planchaste con tus amigos en el parque?
+peso=0.74 | puntaje=0.56 | Conté los enanos, los gigantes, los ogros y los vampiros mientras jugaba en el patio.
+peso=0.68 | puntaje=0.64 | Me imagino una columnita, una mandíbulita, una encíita y una salivita jugando cerquita de mí.
+peso=0.85 | puntaje=0.62 | Guardé una manita, una muñecita, una palmita y una uñita en una cajita de cartón con una cinta azul.
+peso=0.58 | puntaje=0.57 | Yo golpeo, palmeo, chasqueo y rechino cuando estoy contenta y tranquila.
+peso=0.72 | puntaje=0.56 | Mi dibujo quedó sano, herido, mareado y aturdido y lo pegué en la pared.
+peso=0.57 | puntaje=0.56 | Estoy doblando, armando, creando e inventando sin hacer mucho ruido.
+peso=0.85 | puntaje=0.52 | Nosotros emitimos, omitimos, recibimos y percibimos juntos en la escuela.
+peso=0.80 | puntaje=0.53 | A veces sueño con las jirafas, las cebras, las nutrias y las focas y me despierto sonriendo.
+peso=0.77 | puntaje=0.52 | Me imagino un chamán, un profeta, un santo y un ángel cerquita de mí mientras juego en el patio.
+peso=0.70 | puntaje=0.56 | Puse las cacatúitas, las alondritas, las avefríitas y las espátulitas en fila sobre la mesa para contarlos despacio.
+peso=0.75 | puntaje=0.52 | El cuento de hoy fue hermosísimo, lindísimo, preciosísimo y maravillosísimo y me hizo reír mucho.
+peso=0.77 | puntaje=0.62 | Ellos colorean, trazan, borran y subrayan mientras yo los miro desde la ventana.
+peso=0.63 | puntaje=0.51 | Guardé un marmolito, un granitito, un basaltito y un carboncito en una cajita de cartón con una cinta azul.
+peso=0.86 | puntaje=0.59 | ¿Tú estallas, zumbas, silbas y tarareas cuando estás aburrido en casa?
+peso=0.66 | puntaje=0.64 | Puse los tucancitos, los colibriitos, los gorrioncitos y los halconcitos en fila sobre la mesa para contarlos despacio.
+peso=0.62 | puntaje=0.67 | Quiero gatear, marchar, desfilar y pasear cuando tenga un ratito libre.
+peso=0.55 | puntaje=0.57 | Quiero dibujar otra vez los andencitos, los callejoncitos, los bulevarcitos y los paseitos con lápices de colores.
+peso=0.59 | puntaje=0.58 | Me gustan los caballos, los burros, los conejos y los ratones porque cada uno tiene algo especial.
+peso=0.82 | puntaje=0.58 | ¿Ayer ordenaste, clasificaste, agrupaste y separaste con tus amigos en el parque?
+peso=0.74 | puntaje=0.50 | Quiero dibujar otra vez las esquiadoritas, las buceadoritas, las escaladoritas y las montañeritas con lápices de colores.
+peso=0.68 | puntaje=0.65 | En el dibujo aparecen los mirlos, los zorzales, los petirrojos y los ruisenores por todas partes.
+peso=0.66 | puntaje=0.56 | A veces sueño con las telas, las lanas, las sedas y las organzas y me despierto sonriendo.
+peso=0.58 | puntaje=0.61 | Mi dibujo quedó único, diferente, parecido e igual y lo pegué en la pared.
+peso=0.83 | puntaje=0.64 | Mis historias quedaron abundantes, suficientes, necesarias e innecesarias y las leí en voz alta.
+peso=0.86 | puntaje=0.51 | El cuento de hoy fue interesantísimo, increiblísimo, fantástiquísimo y genialísimo y me hizo reír mucho.
+peso=0.79 | puntaje=0.60 | Quiero dibujar otra vez los zapateritos, los sastritos, los peluqueritos y los barberitos con lápices de colores.
+peso=0.65 | puntaje=0.50 | Mi dibujo quedó fino, gordo, flaco y redondo y lo pegué en la pared.
+peso=0.56 | puntaje=0.54 | Yo ardo, cedo, concedo y procedo cuando estoy contenta y tranquila.
+peso=0.72 | puntaje=0.56 | Quiero dibujar otra vez las concertinitas, las melódiquitas, las marimbitas y las celestitas con lápices de colores.
+peso=0.58 | puntaje=0.64 | Me imagino un polvito, un cristalito, un diamantito y un rubiito jugando cerquita de mí.
+peso=0.77 | puntaje=0.55 | Me encantan los fantasmitos, los zombiitos, los brujitos y los hechiceritos porque se ven tiernos en el dibujo.
+peso=0.55 | puntaje=0.61 | Estoy espumando, brillando, alumbrando e iluminando sin hacer mucho ruido.
+peso=0.77 | puntaje=0.64 | Dibujé una estatuita, una pirámidita, una cúpulita y una bóvedita con caritas sonrientes y mejillas rosadas.
+peso=0.81 | puntaje=0.57 | ¿Ayer rompiste, viviste, escribiste y describiste con tus amigos en el parque?
+peso=0.86 | puntaje=0.53 | Mis historias quedaron oscuras, claras, sombrías y radiantes y las leí en voz alta.
+peso=0.76 | puntaje=0.53 | Mi historia quedó pesada, ligera, liviana y densa y quiero contarla otra vez.
+peso=0.85 | puntaje=0.53 | Nosotros estrechamos, llenamos, vaciamos y derramamos juntos en la escuela.
+peso=0.85 | puntaje=0.64 | ¿Tú reparas, arreglas, dañas y estropeas cuando estás aburrido en casa?
+peso=0.59 | puntaje=0.62 | En el dibujo aparecen las abubillas, las sopas, las ensaladas y las pizzas por todas partes.
+peso=0.81 | puntaje=0.63 | Inventé nombres cariñosos para una carniceríita, una pescaderíita, una fruteríita y una verduleríita en mi cuento.
+peso=0.74 | puntaje=0.51 | Nosotros prohibimos, exhibimos, decidimos y coincidimos juntos en la escuela.
+peso=0.83 | puntaje=0.55 | Hoy vi un cohete, un dirigible, un semáforo y un cruce en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.61 | puntaje=0.63 | Mis dibujos quedaron confundidos, seguros, inseguros y decididos y los guardé en mi carpeta.
+peso=0.67 | puntaje=0.52 | Inventé nombres cariñosos para un patiito, un aulito, un pupitrito y un archivadorcito en mi cuento.
+peso=0.59 | puntaje=0.67 | Me encantan las presidentitas, las reinitas, las princesitas y las marineritas porque se ven tiernos en el dibujo.
+peso=0.60 | puntaje=0.54 | Me imagino una motocicletita, una bicicletita, una sandaliita y una zapatillita jugando cerquita de mí.
+peso=0.79 | puntaje=0.62 | A veces sueño con los soldados, los capitanes, los astronautas y los exploradores y me despierto sonriendo.
+peso=0.57 | puntaje=0.62 | Me imagino un uniforme, un disfraz, un collar y un anillo cerquita de mí mientras juego en el patio.
+peso=0.71 | puntaje=0.58 | Me gustan las rayas, las mantarrayas, las anguilas y las morenas porque cada uno tiene algo especial.
+peso=0.76 | puntaje=0.54 | Ayer lavé, sequé, limpié y planché hasta quedarme cansada.
+peso=0.63 | puntaje=0.60 | En mi cuaderno dibujé una comadreja, una mofeta, una zarigüeya y una iguana y les puse colores alegres.
+peso=0.72 | puntaje=0.62 | Mis historias quedaron completas, incompletas, totales y parciales y las leí en voz alta.
+peso=0.58 | puntaje=0.53 | Nosotros dependemos, ofendemos, pretendemos y correspondemos juntos en la escuela.
+peso=0.82 | puntaje=0.61 | Hoy vi una castaña, una bellota, una especia y una canela en un libro de imágenes y me quedé mirando cada dibujo.
+peso=0.71 | puntaje=0.66 | Me encantan los monopatincitos, los triciclitos, los barcitos y los veleritos porque se ven tiernos en el dibujo.
+peso=0.70 | puntaje=0.55 | Quiero aprender más sobre los merengues, los sofás, los sillones y los escritorios cuando vaya a la biblioteca.
+peso=0.68 | puntaje=0.53 | En mi historia aparecen las lechuzitas, las palomitas, las abejitas y las arañitas cantando bajito.
+peso=0.70 | puntaje=0.64 | Quiero recortar, grapar, perforar y pesar cuando tenga un ratito libre.
+peso=0.59 | puntaje=0.56 | Me encantan las llamitas, las alpacitas, las vicuñitas y las gacelitas porque se ven tiernos en el dibujo.
+peso=0.69 | puntaje=0.55 | ¿Ayer recortaste, grapaste, perforaste y pesaste con tus amigos en el parque?
+peso=0.62 | puntaje=0.62 | Estoy madrugando, trasnochando, trabajando y estudiando sin hacer mucho ruido.
+peso=0.62 | puntaje=0.51 | A veces sueño con los trapos, los cepillos, los peines y los jabones y me despierto sonriendo.
+peso=0.86 | puntaje=0.63 | Me imagino una viola, una zanfona, una conga y una darbuka cerquita de mí mientras juego en el patio.
+peso=0.85 | puntaje=0.51 | Mañana sufriré, puliré, sacudiré y aplaudiré si el día está bonito.
+peso=0.65 | puntaje=0.60 | En el dibujo aparecen los maletines, los monederos, los bastones y los juguetes por todas partes.
+peso=0.80 | puntaje=0.51 | A veces sueño con las papas, las patatas, las cebollas y las lechugas y me despierto sonriendo.
+peso=0.82 | puntaje=0.60 | En el dibujo aparecen los hoteles, los hostales, los aeropuertos y los metros por todas partes.
+peso=0.87 | puntaje=0.59 | Quiero aprender más sobre los estadios, los gimnasios, los zoológicos y los acuarios cuando vaya a la biblioteca.
+peso=0.56 | puntaje=0.56 | Dibujé un vaquerito, un jinetito, un torerito y un boxeadorcito con caritas sonrientes y mejillas rosadas.
+peso=0.80 | puntaje=0.58 | Me gustan los caldos, los pures, los espaguetis y los macarrones porque cada uno tiene algo especial.
+peso=0.73 | puntaje=0.60 | Inventé nombres cariñosos para una herrerita, una zapaterita, una modistita y una peluquerita en mi cuento.
+peso=0.72 | puntaje=0.52 | Me imagino un yatito, un submarinito, un avioncito y un helicópterito jugando cerquita de mí.
+peso=0.61 | puntaje=0.65 | Nosotros relatamos, nombramos, deletreamos y pronunciamos juntos en la escuela.
+peso=0.76 | puntaje=0.57 | Inventé un cuento con una capital, una provincia, una región y una frontera, con una aventura sorpresa.
+peso=0.59 | puntaje=0.65 | Puse las joyeríitas, las ferreteríitas, las floristeríitas y las pasteleríitas en fila sobre la mesa para contarlos despacio.
+peso=0.58 | puntaje=0.53 | Cuando era más pequeña, hilaba, ataba, desataba y amarraba en el patio de la escuela.
+peso=0.77 | puntaje=0.56 | Cuando era más pequeña, retrocedía, accedía, excedía y sucedía en el patio de la escuela.
+peso=0.64 | puntaje=0.55 | Mis historias quedaron finas, gordas, flacas y redondas y las leí en voz alta.
+peso=0.65 | puntaje=0.68 | Quiero tocar, acariciar, abrazar y besar cuando tenga un ratito libre.
+peso=0.82 | puntaje=0.68 | Mi dibujo quedó torcido, hueco, sólido y vacío y lo pegué en la pared.
+peso=0.69 | puntaje=0.51 | Nosotros espumamos, brillamos, alumbramos e iluminamos juntos en la escuela.
+peso=0.70 | puntaje=0.57 | Dibujé un algodoncito, un linito, un cuerito y un terciopelito con caritas sonrientes y mejillas rosadas.
+peso=0.74 | puntaje=0.61 | Me imagino un trapito, un cepillito, un peinito y un jaboncito jugando cerquita de mí.
+peso=0.83 | puntaje=0.58 | Me gustan los hornos, los refrigeradores, los congeladores y los microondas porque cada uno tiene algo especial.
+peso=0.57 | puntaje=0.61 | Ellos emiten, omiten, reciben y perciben mientras yo los miro desde la ventana.
+peso=0.83 | puntaje=0.53 | Puse los lápicecitos, los bolígrafitos, los marcadorcitos y los borradorcitos en fila sobre la mesa para contarlos despacio.
+peso=0.73 | puntaje=0.63 | Hoy caminé obedientemente, ordenadamente, desordenadamente y puntualmente por el parque con mi familia.
+peso=0.60 | puntaje=0.58 | En mi cuaderno dibujé una estación, una parada, una farmacia y una panadería y les puse colores alegres.
+peso=0.71 | puntaje=0.56 | Me imagino un soldado, un capitán, un astronauta y un explorador cerquita de mí mientras juego en el patio.
+peso=0.59 | puntaje=0.54 | Me gustan las ballenas, las langostas, las truchas y las sardinas porque cada uno tiene algo especial.
+peso=0.73 | puntaje=0.53 | Quiero dibujar otra vez los pirarucuitos, los quesitos, los huevitos y los arrocecitos con lápices de colores.
+peso=0.58 | puntaje=0.68 | ¿Ayer golpeaste, palmeaste, chasqueaste y rechinaste con tus amigos en el parque?
+peso=0.78 | puntaje=0.54 | Inventé nombres cariñosos para un aluminiito, un plomito, un estañito y un ojito en mi cuento.
+peso=0.83 | puntaje=0.65 | Quiero aprender más sobre las aviadoras, las vikingas, las gladiadoras y las superheroínas cuando vaya a la biblioteca.
+peso=0.85 | puntaje=0.66 | Mis historias quedaron frontales, traseras, delanteras e izquierdas y las leí en voz alta.
+peso=0.72 | puntaje=0.54 | El cuento de hoy fue imposiblísimo, probablísimo, ciertísimo y falsísimo y me hizo reír mucho.
+peso=0.71 | puntaje=0.57 | Me imagino una rosita, una margaritita, una orquídeita y una violetita jugando cerquita de mí.
+peso=0.75 | puntaje=0.56 | Ellos estrechan, llenan, vacian y derraman mientras yo los miro desde la ventana.
+peso=0.78 | puntaje=0.61 | Mi historia quedó derecha, roja, amarilla y morada y quiero contarla otra vez.
+peso=0.61 | puntaje=0.54 | El cuento de hoy fue sonorísimo, estridentísimo, melodiosísimo y armoniosísimo y me hizo reír mucho.
